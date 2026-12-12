@@ -1,0 +1,1386 @@
+{
+  "design": "b_budget_20_R_320_F_per_arm",
+  "panels": {
+    "development": {
+      "empty/M": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.6017595059061166,
+              "series": 58,
+              "series_equal_nmae": 0.6022427236847323,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7512067246192821,
+              "series": 10,
+              "series_equal_nmae": 0.7512067246192821,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7177015182942086,
+              "series": 121,
+              "series_equal_nmae": 0.7177015182942086,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6496228366417285,
+              "series": 189,
+              "series_equal_nmae": 0.6840424811296641,
+              "windows": 418
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.5993603694495754,
+              "series": 58,
+              "series_equal_nmae": 0.5998120396314883,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7476832774779408,
+              "series": 10,
+              "series_equal_nmae": 0.7476832774779408,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.718248193653184,
+              "series": 121,
+              "series_equal_nmae": 0.718248193653184,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6479688456452004,
+              "series": 189,
+              "series_equal_nmae": 0.6834601190764075,
+              "windows": 418
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.6016198210192882,
+              "series": 58,
+              "series_equal_nmae": 0.6021275758707195,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.754672668899509,
+              "series": 10,
+              "series_equal_nmae": 0.754672668899509,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.71681624988485,
+              "series": 121,
+              "series_equal_nmae": 0.71681624988485,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6496123612296754,
+              "series": 189,
+              "series_equal_nmae": 0.6836237689183263,
+              "windows": 418
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.6024136998699463,
+              "series": 58,
+              "series_equal_nmae": 0.6029085289556441,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7526385926709656,
+              "series": 10,
+              "series_equal_nmae": 0.7526385926709656,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7157896919269007,
+              "series": 121,
+              "series_equal_nmae": 0.7157896919269007,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.649608653819545,
+              "series": 189,
+              "series_equal_nmae": 0.683098589043873,
+              "windows": 418
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.6005959807066248,
+              "series": 58,
+              "series_equal_nmae": 0.601069970120625,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7487765096553884,
+              "series": 10,
+              "series_equal_nmae": 0.7487765096553884,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7169053508277446,
+              "series": 121,
+              "series_equal_nmae": 0.7169053508277446,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6484444375071177,
+              "series": 189,
+              "series_equal_nmae": 0.683044290019615,
+              "windows": 418
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": -0.00047559186191728026,
+            "loss": 218,
+            "series_equal_gain": 0.00041582905679244856,
+            "tie": 0,
+            "win": 200
+          },
+          "start": {
+            "gain": 0.0011679237225576387,
+            "loss": 212,
+            "series_equal_gain": 0.0005794788987113294,
+            "tie": 0,
+            "win": 206
+          },
+          "switch/F4": {
+            "gain": 0.0011642163124272894,
+            "loss": 207,
+            "series_equal_gain": 5.429902425797741e-05,
+            "tie": 0,
+            "win": 211
+          }
+        }
+      },
+      "empty/both": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.612579897371205,
+              "series": 58,
+              "series_equal_nmae": 0.6128442190627116,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7675884502056903,
+              "series": 10,
+              "series_equal_nmae": 0.7675884502056903,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7274947107539772,
+              "series": 121,
+              "series_equal_nmae": 0.7274947107539772,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6606780661097095,
+              "series": 189,
+              "series_equal_nmae": 0.6944323238567482,
+              "windows": 418
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.6070721405886716,
+              "series": 58,
+              "series_equal_nmae": 0.60729612336156,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7600333965702569,
+              "series": 10,
+              "series_equal_nmae": 0.7600333965702569,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7280053344387747,
+              "series": 121,
+              "series_equal_nmae": 0.7280053344387747,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6567165585195948,
+              "series": 189,
+              "series_equal_nmae": 0.6926569025807661,
+              "windows": 418
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.6143916509829069,
+              "series": 58,
+              "series_equal_nmae": 0.6146739149177787,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7652199518665999,
+              "series": 10,
+              "series_equal_nmae": 0.7652199518665999,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7254806538257913,
+              "series": 121,
+              "series_equal_nmae": 0.7254806538257913,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6609823241392149,
+              "series": 189,
+              "series_equal_nmae": 0.6935790777609413,
+              "windows": 418
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.6148876574782599,
+              "series": 58,
+              "series_equal_nmae": 0.6151244605264988,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7676127398939522,
+              "series": 10,
+              "series_equal_nmae": 0.7676127398939522,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7237338308569407,
+              "series": 121,
+              "series_equal_nmae": 0.7237338308569407,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6610106007209585,
+              "series": 189,
+              "series_equal_nmae": 0.6927256065775993,
+              "windows": 418
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.6102220039981301,
+              "series": 58,
+              "series_equal_nmae": 0.6104487658866451,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7617574243329871,
+              "series": 10,
+              "series_equal_nmae": 0.7617574243329872,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.726065469831298,
+              "series": 121,
+              "series_equal_nmae": 0.726065469831298,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6582566360058038,
+              "series": 189,
+              "series_equal_nmae": 0.6924736746790601,
+              "windows": 418
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": -0.001540077486208936,
+            "loss": 204,
+            "series_equal_gain": 0.0001832279017060268,
+            "tie": 0,
+            "win": 214
+          },
+          "start": {
+            "gain": 0.0027256881334111467,
+            "loss": 218,
+            "series_equal_gain": 0.001105403081881305,
+            "tie": 0,
+            "win": 200
+          },
+          "switch/F4": {
+            "gain": 0.0027539647151548228,
+            "loss": 218,
+            "series_equal_gain": 0.00025193189853926214,
+            "tie": 0,
+            "win": 200
+          }
+        }
+      },
+      "native/M": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.597070282224583,
+              "series": 58,
+              "series_equal_nmae": 0.5973873204218306,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.743633796369499,
+              "series": 10,
+              "series_equal_nmae": 0.743633796369499,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7169911261611978,
+              "series": 121,
+              "series_equal_nmae": 0.7169911261611978,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6458094273971358,
+              "series": 189,
+              "series_equal_nmae": 0.6816969778500851,
+              "windows": 418
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.595487124411211,
+              "series": 58,
+              "series_equal_nmae": 0.5957966932938211,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7411576809132308,
+              "series": 10,
+              "series_equal_nmae": 0.7411576809132308,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7175339029847433,
+              "series": 121,
+              "series_equal_nmae": 0.7175339029847433,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6447562212233598,
+              "series": 189,
+              "series_equal_nmae": 0.6814253295308352,
+              "windows": 418
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.5974910309804784,
+              "series": 58,
+              "series_equal_nmae": 0.5977868489973036,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7480851359236624,
+              "series": 10,
+              "series_equal_nmae": 0.7480851359236624,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7186221965897976,
+              "series": 121,
+              "series_equal_nmae": 0.7186221965897976,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6469662348954425,
+              "series": 189,
+              "series_equal_nmae": 0.6830993353886018,
+              "windows": 418
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.5977756314447924,
+              "series": 58,
+              "series_equal_nmae": 0.597998860690701,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7438976185630769,
+              "series": 10,
+              "series_equal_nmae": 0.7438976185630769,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7181701998810783,
+              "series": 121,
+              "series_equal_nmae": 0.7181701998810783,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6466096560034574,
+              "series": 189,
+              "series_equal_nmae": 0.6826534618587402,
+              "windows": 418
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.5966626584316598,
+              "series": 58,
+              "series_equal_nmae": 0.5968938935323326,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.74095501027231,
+              "series": 10,
+              "series_equal_nmae": 0.74095501027231,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7191182989506635,
+              "series": 121,
+              "series_equal_nmae": 0.7191182989506635,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6459182244039695,
+              "series": 189,
+              "series_equal_nmae": 0.6827656619080882,
+              "windows": 418
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": -0.0011620031806096817,
+            "loss": 237,
+            "series_equal_gain": -0.0013403323772529304,
+            "tie": 0,
+            "win": 181
+          },
+          "start": {
+            "gain": 0.001048010491473016,
+            "loss": 211,
+            "series_equal_gain": 0.00033367348051363386,
+            "tie": 0,
+            "win": 207
+          },
+          "switch/F4": {
+            "gain": 0.0006914315994878964,
+            "loss": 210,
+            "series_equal_gain": -0.00011220004934799592,
+            "tie": 0,
+            "win": 208
+          }
+        }
+      },
+      "native/both": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.5968389983697604,
+              "series": 58,
+              "series_equal_nmae": 0.5970981010668812,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7438275224377888,
+              "series": 10,
+              "series_equal_nmae": 0.7438275224377888,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7256529999593822,
+              "series": 121,
+              "series_equal_nmae": 0.7256529999593822,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6481931494584335,
+              "series": 189,
+              "series_equal_nmae": 0.687163905192287,
+              "windows": 418
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.5957474206234699,
+              "series": 58,
+              "series_equal_nmae": 0.5959913932407647,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7437592656418258,
+              "series": 10,
+              "series_equal_nmae": 0.7437592656418258,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7268922773989118,
+              "series": 121,
+              "series_equal_nmae": 0.7268922773989118,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6478742183999356,
+              "series": 189,
+              "series_equal_nmae": 0.6876140689399521,
+              "windows": 418
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.5970583822607917,
+              "series": 58,
+              "series_equal_nmae": 0.597053362652149,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7498559226837785,
+              "series": 10,
+              "series_equal_nmae": 0.7498559226837785,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7241370389886421,
+              "series": 121,
+              "series_equal_nmae": 0.7241370389886421,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6484660834114839,
+              "series": 189,
+              "series_equal_nmae": 0.6864986030597255,
+              "windows": 418
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.6005386718811002,
+              "series": 58,
+              "series_equal_nmae": 0.6004979517215466,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7469580739477987,
+              "series": 10,
+              "series_equal_nmae": 0.7469580739477987,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7227729022543646,
+              "series": 121,
+              "series_equal_nmae": 0.7227729022543646,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.649933690918978,
+              "series": 189,
+              "series_equal_nmae": 0.6865290111751631,
+              "windows": 418
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.5991161940232048,
+              "series": 58,
+              "series_equal_nmae": 0.5990742572855814,
+              "windows": 257
+            },
+            "Currency": {
+              "nmae": 0.7459352685917787,
+              "series": 10,
+              "series_equal_nmae": 0.7459352685917787,
+              "windows": 40
+            },
+            "SearchTrend": {
+              "nmae": 0.7254861052095463,
+              "series": 121,
+              "series_equal_nmae": 0.7254861052095463,
+              "windows": 121
+            },
+            "all": {
+              "nmae": 0.6497466299951911,
+              "series": 189,
+              "series_equal_nmae": 0.6877750176658022,
+              "windows": 418
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": -0.0018724115952553917,
+            "loss": 224,
+            "series_equal_gain": -0.0001609487258500369,
+            "tie": 0,
+            "win": 194
+          },
+          "start": {
+            "gain": -0.0012805465837071109,
+            "loss": 235,
+            "series_equal_gain": -0.0012764146060765603,
+            "tie": 0,
+            "win": 183
+          },
+          "switch/F4": {
+            "gain": 0.0001870609237869722,
+            "loss": 231,
+            "series_equal_gain": -0.0012460064906390776,
+            "tie": 0,
+            "win": 187
+          }
+        }
+      }
+    },
+    "historical": {
+      "empty/M": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7104738141632823,
+              "series": 59,
+              "series_equal_nmae": 0.7134876185526966,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6719455419287695,
+              "series": 10,
+              "series_equal_nmae": 0.6719455419287695,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2175464998506211,
+              "series": 120,
+              "series_equal_nmae": 1.2175464998506211,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8873979128008967,
+              "series": 189,
+              "series_equal_nmae": 1.0313270100315943,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9757731758857254,
+              "series": 178,
+              "series_equal_nmae": 1.0899614726730698,
+              "windows": 652
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.7071618493239984,
+              "series": 59,
+              "series_equal_nmae": 0.7102954942148768,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6647159028723687,
+              "series": 10,
+              "series_equal_nmae": 0.6647159028723687,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2112215878755155,
+              "series": 120,
+              "series_equal_nmae": 1.2112215878755155,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8826241376738827,
+              "series": 189,
+              "series_equal_nmae": 1.0259321890606523,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9715293857959897,
+              "series": 178,
+              "series_equal_nmae": 1.0850585624038664,
+              "windows": 652
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.7101175381295606,
+              "series": 59,
+              "series_equal_nmae": 0.7120982521461432,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6721706004920683,
+              "series": 10,
+              "series_equal_nmae": 0.6721706004920683,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2175811905306277,
+              "series": 120,
+              "series_equal_nmae": 1.2175811905306277,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8872385491202882,
+              "series": 189,
+              "series_equal_nmae": 1.030927226165177,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.975533483160198,
+              "series": 178,
+              "series_equal_nmae": 1.0898776979613531,
+              "windows": 652
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7098180399321913,
+              "series": 59,
+              "series_equal_nmae": 0.7118110927278123,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6725342256519041,
+              "series": 10,
+              "series_equal_nmae": 0.6725342256519041,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2171712723389927,
+              "series": 120,
+              "series_equal_nmae": 1.2171712723389927,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8869653490791416,
+              "series": 189,
+              "series_equal_nmae": 1.0305965577150216,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9752810637878372,
+              "series": 178,
+              "series_equal_nmae": 1.0890641829888623,
+              "windows": 652
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.7067132581098649,
+              "series": 59,
+              "series_equal_nmae": 0.7088069711010969,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6657423712377883,
+              "series": 10,
+              "series_equal_nmae": 0.6657423712377883,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.212028906328706,
+              "series": 120,
+              "series_equal_nmae": 1.212028906328706,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8827692429332067,
+              "series": 189,
+              "series_equal_nmae": 1.0260344114644833,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9716505952566205,
+              "series": 178,
+              "series_equal_nmae": 1.0849265907618784,
+              "windows": 652
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": -0.00014510525932391762,
+            "loss": 514,
+            "series_equal_gain": -0.00010222240383096792,
+            "tie": 0,
+            "win": 496
+          },
+          "start": {
+            "gain": 0.004469306187081571,
+            "loss": 441,
+            "series_equal_gain": 0.004892814700693776,
+            "tie": 0,
+            "win": 569
+          },
+          "switch/F4": {
+            "gain": 0.00419610614593491,
+            "loss": 434,
+            "series_equal_gain": 0.004562146250538395,
+            "tie": 0,
+            "win": 576
+          }
+        }
+      },
+      "empty/both": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7115608659725794,
+              "series": 59,
+              "series_equal_nmae": 0.714421649085266,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6502831183043173,
+              "series": 10,
+              "series_equal_nmae": 0.6502831183043173,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.239527794103437,
+              "series": 120,
+              "series_equal_nmae": 1.239527794103437,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8936799940520671,
+              "series": 189,
+              "series_equal_nmae": 1.0444288030237372,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9875184410295382,
+              "series": 178,
+              "series_equal_nmae": 1.1032501829825532,
+              "windows": 652
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.7091532677606265,
+              "series": 59,
+              "series_equal_nmae": 0.7118189037540538,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6444453315231677,
+              "series": 10,
+              "series_equal_nmae": 0.6444453315231679,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2214457790046178,
+              "series": 120,
+              "series_equal_nmae": 1.2214457790046178,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8853458523389344,
+              "series": 189,
+              "series_equal_nmae": 1.0318267836892856,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9768131681891408,
+              "series": 178,
+              "series_equal_nmae": 1.0902686911469794,
+              "windows": 652
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.7117356154113117,
+              "series": 59,
+              "series_equal_nmae": 0.7140394474153394,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6492987672196833,
+              "series": 10,
+              "series_equal_nmae": 0.6492987672196833,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2387778381035424,
+              "series": 120,
+              "series_equal_nmae": 1.2387778381035424,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8934103830846188,
+              "series": 189,
+              "series_equal_nmae": 1.0437812467837404,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9873587375979531,
+              "series": 178,
+              "series_equal_nmae": 1.1035746051515243,
+              "windows": 652
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7105861576876678,
+              "series": 59,
+              "series_equal_nmae": 0.7127988174147835,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6498448993975637,
+              "series": 10,
+              "series_equal_nmae": 0.6498448993975637,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2387707800655625,
+              "series": 120,
+              "series_equal_nmae": 1.2387707800655625,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8928359975164121,
+              "series": 189,
+              "series_equal_nmae": 1.0434183747582824,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9867136899839942,
+              "series": 178,
+              "series_equal_nmae": 1.1021899252752936,
+              "windows": 652
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.7087847255324052,
+              "series": 59,
+              "series_equal_nmae": 0.7112010076107894,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.644910792661241,
+              "series": 10,
+              "series_equal_nmae": 0.644910792661241,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.224046488321317,
+              "series": 120,
+              "series_equal_nmae": 1.224046488321317,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8861182317867535,
+              "series": 189,
+              "series_equal_nmae": 1.0333097670592963,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9779126051264267,
+              "series": 178,
+              "series_equal_nmae": 1.0916163308576912,
+              "windows": 652
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": -0.0007723794478191545,
+            "loss": 525,
+            "series_equal_gain": -0.0014829833700107239,
+            "tie": 0,
+            "win": 485
+          },
+          "start": {
+            "gain": 0.007292151297865294,
+            "loss": 425,
+            "series_equal_gain": 0.010471479724444097,
+            "tie": 0,
+            "win": 585
+          },
+          "switch/F4": {
+            "gain": 0.006717765729658542,
+            "loss": 433,
+            "series_equal_gain": 0.010108607698986045,
+            "tie": 0,
+            "win": 577
+          }
+        }
+      },
+      "native/M": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7114619303675556,
+              "series": 59,
+              "series_equal_nmae": 0.7141952843585403,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6690840583006079,
+              "series": 10,
+              "series_equal_nmae": 0.6690840583006079,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2067211328033363,
+              "series": 120,
+              "series_equal_nmae": 1.206721132803336,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8837941340014034,
+              "series": 189,
+              "series_equal_nmae": 1.024523271410372,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9715705340636395,
+              "series": 178,
+              "series_equal_nmae": 1.0839683638371038,
+              "windows": 652
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.7082246754627471,
+              "series": 59,
+              "series_equal_nmae": 0.7110901887906155,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6614720821020285,
+              "series": 10,
+              "series_equal_nmae": 0.6614720821020285,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2015946091459881,
+              "series": 120,
+              "series_equal_nmae": 1.2015946091459881,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8794503356507619,
+              "series": 189,
+              "series_equal_nmae": 1.019896270143837,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9678992264068843,
+              "series": 178,
+              "series_equal_nmae": 1.0798115566803697,
+              "windows": 652
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.7107972146244048,
+              "series": 59,
+              "series_equal_nmae": 0.713622038568451,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6679671415430344,
+              "series": 10,
+              "series_equal_nmae": 0.6679671415430344,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2044933917438823,
+              "series": 120,
+              "series_equal_nmae": 1.2044933917438823,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.882527527946063,
+              "series": 189,
+              "series_equal_nmae": 1.0228707867737292,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9698022750588929,
+              "series": 178,
+              "series_equal_nmae": 1.0819741930768096,
+              "windows": 652
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7109529135451931,
+              "series": 59,
+              "series_equal_nmae": 0.7138034977492916,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6677980254979936,
+              "series": 10,
+              "series_equal_nmae": 0.6677980254979936,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2053614497561667,
+              "series": 120,
+              "series_equal_nmae": 1.2053614497561667,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8829049771404709,
+              "series": 189,
+              "series_equal_nmae": 1.0234696327668156,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9706346915706563,
+              "series": 178,
+              "series_equal_nmae": 1.0829212122796037,
+              "windows": 652
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.70806594401703,
+              "series": 59,
+              "series_equal_nmae": 0.71105873585735,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6608024074618967,
+              "series": 10,
+              "series_equal_nmae": 0.6608024074618966,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2015750121234317,
+              "series": 120,
+              "series_equal_nmae": 1.2015750121234317,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8792906082376154,
+              "series": 189,
+              "series_equal_nmae": 1.0198385764286477,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9677774145037852,
+              "series": 178,
+              "series_equal_nmae": 1.079704315630981,
+              "windows": 652
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": 0.00015972741314651637,
+            "loss": 516,
+            "series_equal_gain": 5.7693715189217674e-05,
+            "tie": 0,
+            "win": 494
+          },
+          "start": {
+            "gain": 0.0032369197084476777,
+            "loss": 457,
+            "series_equal_gain": 0.003032210345081494,
+            "tie": 0,
+            "win": 553
+          },
+          "switch/F4": {
+            "gain": 0.003614368902855471,
+            "loss": 444,
+            "series_equal_gain": 0.0036310563381678983,
+            "tie": 0,
+            "win": 566
+          }
+        }
+      },
+      "native/both": {
+        "readouts": {
+          "fixed/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7156226861236924,
+              "series": 59,
+              "series_equal_nmae": 0.717880983464239,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6540943989530709,
+              "series": 10,
+              "series_equal_nmae": 0.6540943989530709,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2255288912996618,
+              "series": 120,
+              "series_equal_nmae": 1.2255288912996618,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8912795229021943,
+              "series": 189,
+              "series_equal_nmae": 1.0368221638618,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9852917381616867,
+              "series": 178,
+              "series_equal_nmae": 1.0978059084233878,
+              "windows": 652
+            }
+          },
+          "fixed/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.712135468285176,
+              "series": 59,
+              "series_equal_nmae": 0.714730264561058,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6467598258252606,
+              "series": 10,
+              "series_equal_nmae": 0.6467598258252606,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2085273105560093,
+              "series": 120,
+              "series_equal_nmae": 1.2085273105560093,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8825943781579567,
+              "series": 189,
+              "series_equal_nmae": 1.0246558790162759,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9741043493202562,
+              "series": 178,
+              "series_equal_nmae": 1.08518681483361,
+              "windows": 652
+            }
+          },
+          "start": {
+            "CommodityPrice": {
+              "nmae": 0.7149393642324374,
+              "series": 59,
+              "series_equal_nmae": 0.7175563565797517,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6504302388492337,
+              "series": 10,
+              "series_equal_nmae": 0.6504302388492337,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2228361181215894,
+              "series": 120,
+              "series_equal_nmae": 1.2228361181215894,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.889584828452016,
+              "series": 189,
+              "series_equal_nmae": 1.034817257149674,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9827171723489548,
+              "series": 178,
+              "series_equal_nmae": 1.0948892053711266,
+              "windows": 652
+            }
+          },
+          "switch/F4": {
+            "CommodityPrice": {
+              "nmae": 0.7149539611740319,
+              "series": 59,
+              "series_equal_nmae": 0.717517932115974,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6503441361276963,
+              "series": 10,
+              "series_equal_nmae": 0.6503441361276963,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.2245195612210675,
+              "series": 120,
+              "series_equal_nmae": 1.2245195612210675,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8901842913842292,
+              "series": 189,
+              "series_equal_nmae": 1.0358695592732674,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.984312115812855,
+              "series": 178,
+              "series_equal_nmae": 1.097296110626843,
+              "windows": 652
+            }
+          },
+          "switch/updated_F": {
+            "CommodityPrice": {
+              "nmae": 0.7122234927819048,
+              "series": 59,
+              "series_equal_nmae": 0.7150054507179957,
+              "windows": 550
+            },
+            "Currency": {
+              "nmae": 0.6446283041342715,
+              "series": 10,
+              "series_equal_nmae": 0.6446283041342715,
+              "windows": 100
+            },
+            "SearchTrend": {
+              "nmae": 1.211016363706154,
+              "series": 120,
+              "series_equal_nmae": 1.211016363706154,
+              "windows": 360
+            },
+            "all": {
+              "nmae": 0.8833184577996933,
+              "series": 189,
+              "series_equal_nmae": 1.0262093559705976,
+              "windows": 1010
+            },
+            "no_exact_earlier_event_repeat": {
+              "nmae": 0.9752872871137083,
+              "series": 178,
+              "series_equal_nmae": 1.087080228674856,
+              "windows": 652
+            }
+          }
+        },
+        "switch_vs": {
+          "fixed/updated_F": {
+            "gain": -0.0007240796417366499,
+            "loss": 516,
+            "series_equal_gain": -0.0015534769543217569,
+            "tie": 0,
+            "win": 494
+          },
+          "start": {
+            "gain": 0.006266370652322695,
+            "loss": 452,
+            "series_equal_gain": 0.00860790117907657,
+            "tie": 0,
+            "win": 558
+          },
+          "switch/F4": {
+            "gain": 0.006865833584535841,
+            "loss": 423,
+            "series_equal_gain": 0.009660203302669704,
+            "tie": 0,
+            "win": 587
+          }
+        }
+      }
+    }
+  },
+  "promote": false
+}

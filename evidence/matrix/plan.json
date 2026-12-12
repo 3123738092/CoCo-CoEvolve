@@ -1,0 +1,99 @@
+{
+  "f1_sha256": "279c09f3afc21c4540bc36401c0715b5849a84a49bc22df5e42dac96f4644271",
+  "arms": {
+    "reward_F0": {
+      "sha256": "6682d226692946ba8651f3a3b43bf81c362e140dc6524705f408cef61e74a80e"
+    },
+    "reward_F1": {
+      "sha256": "2ec0e9f269f05bddcf33f652897ddf98a7ca087fccf206f428b94a9f590d9829"
+    }
+  },
+  "parent_r20": "a130b601c5d88804655be8999586d95a99bd0952eff0aadbb25e684c24a02ad8",
+  "seq_weights_sha256": "c70a3b3c68d8a0dd0332f46a016f9acce54969df0bf3ccf91ebe4a848c22c90d",
+  "archived_scores": {
+    "development": {
+      "R20/R20": "0ce4150c711dfcc84545fe5fdb6cd30b9cec4585cf32e6e29cbf97c562cc9e45",
+      "R40_alt/R20": "5f8b932e97475a850a36aa6b4abc3e0a97497c0690502c8544e42e675dbe8071",
+      "R20/R40_alt": "969dca8cccf53a0e472d5a2676ab84b094c698d5796ee33aa2b9f85c6a9a84f2",
+      "R40_alt/R40_alt": "145457bab503f1dec7e780a6c3435d626fd019e1be56ce728458319a3dcb8965"
+    },
+    "historical": {
+      "R20/R20": "0ab42fe4f6dbd177a6fd5cdee930eaa85b5394b75dd0754c8966f45569368321",
+      "R40_alt/R20": "8abb07cbd0e3612636db31d0bc3d28d4e3cd90f4b9de056c14c545d7e183e6e6",
+      "R20/R40_alt": "95aff718fe5719595fb810672886d7c2691ccdf177f61f8e191e83a9b7e50ade",
+      "R40_alt/R40_alt": "1edb30e8ba54d3cbcb27ba2ed2a1a86aa4413ac8aeba24671604a84c171e0d3b"
+    }
+  },
+  "archived_sources": {
+    "development": {
+      "R20": {
+        "content_sha256": "a7f97ce1a6a2cba9f69c738f269839a0a7b8b642624bcc57899bafc140d21abc",
+        "config_sha256": "6edb1bf1cd5ed2eccaa7925adfcb4fb89374dbc03c83c89fd29e2b399f8822a3",
+        "sampling": {
+          "engine": "vllm",
+          "input_sha256": "150a6603101cd397b4c77ffe5f4559c92ceda69138d349ed8a50dce22e966108",
+          "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "adapter_revision": "adapter",
+          "max_model_len": 16384,
+          "max_tokens": 256,
+          "n": 5,
+          "dtype": "bfloat16",
+          "temperature": 1.0
+        }
+      },
+      "R40_alt": {
+        "content_sha256": "1b8565ff9af8a4ce1ad595e57fb7b1aca0e6a04d8678b6853fe0cdabf6b05f10",
+        "config_sha256": "6edb1bf1cd5ed2eccaa7925adfcb4fb89374dbc03c83c89fd29e2b399f8822a3",
+        "sampling": {
+          "engine": "vllm",
+          "input_sha256": "150a6603101cd397b4c77ffe5f4559c92ceda69138d349ed8a50dce22e966108",
+          "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "adapter_revision": "adapter",
+          "max_model_len": 16384,
+          "max_tokens": 256,
+          "n": 5,
+          "dtype": "bfloat16",
+          "temperature": 1.0
+        }
+      }
+    },
+    "historical": {
+      "R20": {
+        "content_sha256": "8bfe36b48bf0f3937b8cbc10621c444595037b96b81207db5d21fe22fa724a17",
+        "config_sha256": "e96d2af574a7c4d26b9aaa70d357e6d4d1f3c4ed2b675234eb5d24482e073292",
+        "sampling": {
+          "engine": "vllm",
+          "input_sha256": "0ebbb5933101b25e03a7c65395bd8b756d531b4fb680ab8cc18fc0c1c0f83b6b",
+          "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "adapter_revision": "8c4c0d1aaf8d8891aac9800e3b833f57d88e248b1ecebc8f0b9040fa5d0849e2",
+          "max_model_len": 16384,
+          "max_tokens": 256,
+          "n": 5,
+          "dtype": "bfloat16",
+          "temperature": 1.0
+        }
+      },
+      "R40_alt": {
+        "content_sha256": "5eb5f422879a100bcd8581c0a82f5f22c1e29f4c93155658c2af62917b322cb5",
+        "config_sha256": "97672be86594047ce1770b006721c9cf60800a1d078fafe8f06592aa028e4380",
+        "sampling": {
+          "engine": "vllm",
+          "input_sha256": "0ebbb5933101b25e03a7c65395bd8b756d531b4fb680ab8cc18fc0c1c0f83b6b",
+          "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+          "adapter_revision": "2ec0e9f269f05bddcf33f652897ddf98a7ca087fccf206f428b94a9f590d9829",
+          "max_model_len": 8192,
+          "max_tokens": 256,
+          "n": 5,
+          "dtype": "bfloat16",
+          "temperature": 1.0,
+          "max_num_seqs": 32,
+          "max_num_batched_tokens": 8192
+        }
+      }
+    }
+  },
+  "train_prompts_sha256": "d7d3c93fc0935095a023a38ca71adb4d1e89772c512a1be11a2afcddbaf79335",
+  "scope": "supplement the archived two by two, seed 42",
+  "historical_seq_config_sha256": "b136b0c3de5059c017e1490aa429ce5f09d89ccc8d2a79a09092777c63be0918",
+  "contrast_sign": "lower nMAE is better; alt minus seq; seq minus R20"
+}

@@ -1,0 +1,33 @@
+{
+  "train_freeze": {
+    "input_sha256": "11b9ad0bc5344eba700c89d69e3598eba4efbc162737b2b8fefc4515c7ea0916",
+    "labels_sha256": "3f4958293642b3643d18e716ad499855ea6bb3641945c664ef25d863bea9df34",
+    "counts": {
+      "train": 5110
+    }
+  },
+  "cache_sha256": "5583d2259b3c87cf4c38960ae1d78038468138be55a1cebdf72f22b6568764c0",
+  "rollout_receipt": {
+    "windows": 5110,
+    "dtype": "bfloat16",
+    "n": 5,
+    "r40_weights_sha256": "c70a3b3c68d8a0dd0332f46a016f9acce54969df0bf3ccf91ebe4a848c22c90d",
+    "prompt_shards_sha256": "29b2bd281a290f4404b31b984b9280a619fbab34913baf2d5e6b37806996c619",
+    "raw_configs_sha256": {
+      "part_00": "e73835a732ee7fe4bffbd083c5caa2d9be928b44d203ec7714c70f50365e791d",
+      "part_01": "ffb0554c9875f4ea043039258e92035700ef08f184115bb4b629a278c0fddeed",
+      "part_02": "4ad033a4818167b7254a3f7206780f14cebce29cd31af713036e36b042e531e3"
+    }
+  },
+  "parent": "279c09f3afc21c4540bc36401c0715b5849a84a49bc22df5e42dac96f4644271",
+  "seed": 42,
+  "mode": "both",
+  "epochs": 1,
+  "updates": 320,
+  "batch_size": 16,
+  "lr": 1e-05,
+  "optimizer": "fresh AdamW",
+  "train_windows": 5110,
+  "changed_tensors": 194,
+  "adapter_sha256": "783eed06688748e09833a877e818cc5aefda42d2516c90307337862899d1e87a"
+}

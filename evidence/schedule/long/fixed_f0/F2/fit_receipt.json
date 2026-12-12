@@ -1,0 +1,32 @@
+{
+  "train_freeze": {
+    "input_sha256": "11b9ad0bc5344eba700c89d69e3598eba4efbc162737b2b8fefc4515c7ea0916",
+    "labels_sha256": "3f4958293642b3643d18e716ad499855ea6bb3641945c664ef25d863bea9df34",
+    "counts": {
+      "train": 5110
+    }
+  },
+  "cache_sha256": "ce0180d91a564a48e62863c88caf0f9e82d2d3aaf8264ae7aaa595457a60d500",
+  "rollout_receipt": {
+    "engine": "vllm",
+    "input_sha256": "d7d3c93fc0935095a023a38ca71adb4d1e89772c512a1be11a2afcddbaf79335",
+    "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "adapter_revision": "984f1cedcc0199679d45407c78da217a7e0307c489b9f1d32f4fd6a13194d337",
+    "max_model_len": 16384,
+    "max_tokens": 256,
+    "n": 5,
+    "dtype": "bfloat16",
+    "temperature": 1.0
+  },
+  "parent": "0689d30ba1acde8af3d7de2b0905eee352439f921f6aecf7bdb4f4a9ab88cd67",
+  "seed": 42,
+  "mode": "both",
+  "epochs": 1,
+  "updates": 320,
+  "batch_size": 16,
+  "lr": 1e-05,
+  "optimizer": "fresh AdamW",
+  "train_windows": 5110,
+  "changed_tensors": 194,
+  "adapter_sha256": "739d40e2a6e6ddd35e1ee15569637245db8a9f8d327001526a5db307c1389fbe"
+}

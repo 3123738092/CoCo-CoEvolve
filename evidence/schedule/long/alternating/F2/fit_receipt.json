@@ -1,0 +1,16 @@
+{
+  "inputs_sha256": "048c658b03073758a2518fdba375264d9a9c8670f6212d4f3a3320124a81a626",
+  "labels_sha256": "39c9dd6df07beacc6492ae211878c9ba54df04fc3c58652e87cbab29a0809fed",
+  "f1_adapter_sha256": "279c09f3afc21c4540bc36401c0715b5849a84a49bc22df5e42dac96f4644271",
+  "r40_weights_sha256": "15bfd16fb0b23a72c5e5559453a466b44fd9bc97b5aa28edb05f46a037cb5f62",
+  "cache_config_sha256": "528fc6892a4d0b099a097787b81abc8d15488a178f727a88b05cb5fcdee05185",
+  "epochs": 1,
+  "seed": 42,
+  "batch_size": 16,
+  "learning_rate": 1e-05,
+  "optimizer": "fresh AdamW",
+  "train_windows": 5110,
+  "updates": 320,
+  "updated_lora_tensors": 194,
+  "f2_adapter_sha256": "33fa621ed6a9385703b337f5493e42ef9407945c973d5ff17d062c0b8f4f29cc"
+}

@@ -1,0 +1,1 @@
+{"seed": 42, "epochs": 1, "learning_rate": 1e-05, "inputs_sha256": "048c658b03073758a2518fdba375264d9a9c8670f6212d4f3a3320124a81a626", "labels_sha256": "39c9dd6df07beacc6492ae211878c9ba54df04fc3c58652e87cbab29a0809fed", "counts": {"train": 5110, "validation": 418, "test": 0}, "validation_normalized_mae": 0.6845264228858489}

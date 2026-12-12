@@ -1,0 +1,78 @@
+{
+  "R60/F2": {
+    "r_updates": 60,
+    "f_updates": 640,
+    "forecaster_sha256": "76e7f22bc2d635dd220b0493cbff9c03ae1bad9badcad74b362eb0a4e3add70f",
+    "metrics": {
+      "development": {
+        "native/both": 0.6580799729557631,
+        "empty/both": 0.6781816390382697
+      },
+      "historical": {
+        "native/both": 0.9193953762572986,
+        "empty/both": 0.9226402602486917
+      }
+    },
+    "score_sha256": {
+      "development": "9100350a28e4fe292122dbd6600454fab809183f53d1e15c93a137fb158bc5a8",
+      "historical": "041bdf4866dafc54be4576e3a8efc088c51d2bf3931222cc4f5f0d55b292f8a1"
+    }
+  },
+  "R60/F3": {
+    "r_updates": 60,
+    "f_updates": 960,
+    "forecaster_sha256": "87a83bdd714988f0d97322409a935619b09ab9756c9ee1ab5b4d4def23f4dab7",
+    "metrics": {
+      "development": {
+        "native/both": 0.6501100051975054,
+        "empty/both": 0.6640504805563734
+      },
+      "historical": {
+        "native/both": 0.895547909303866,
+        "empty/both": 0.8999395144885378
+      }
+    },
+    "score_sha256": {
+      "development": "62cec14b0d738767216bb645fb0aa82ea4568a461f8a94ebf6108d864bb36c0d",
+      "historical": "a4858515a7ee7b06c3df8720b87a1ce9b1f50712cb01435c48f8236f30a3c014"
+    }
+  },
+  "R80/F3": {
+    "r_updates": 80,
+    "f_updates": 960,
+    "forecaster_sha256": "324aaebe7902042769f58d26416c12965cded80518c0810f8e8ab4d4dac3401a",
+    "metrics": {
+      "development": {
+        "native/both": 0.6511355899178543,
+        "empty/both": 0.6659117323786979
+      },
+      "historical": {
+        "native/both": 0.8972667591366522,
+        "empty/both": 0.9014499989172523
+      }
+    },
+    "score_sha256": {
+      "development": "840a2df49104c976792d3262e09884df26862e4a7ca5eae86700a3a1f1a128b7",
+      "historical": "207c96b27609e278682de9a43fab2256bbbc779df8d6fea0ee7968b92e2ceace"
+    }
+  },
+  "R80/F4": {
+    "r_updates": 80,
+    "f_updates": 1280,
+    "forecaster_sha256": "64f07beb7ac719c23ba53d21009629dcb4d91adcb801d742e36220ebd755e4de",
+    "metrics": {
+      "development": {
+        "native/both": 0.6503756348834622,
+        "empty/both": 0.6617732680540619
+      },
+      "historical": {
+        "native/both": 0.8876210145882928,
+        "empty/both": 0.8922595512229068
+      }
+    },
+    "score_sha256": {
+      "development": "0085dff2a6a7724bf91fc54550d4b608624f07201fc516fccb10c06492ffc30f",
+      "historical": "df5be76c3bd07eb718a838952f89dfe1348a4948443fddec3cb36ee159f18cd6"
+    }
+  }
+}

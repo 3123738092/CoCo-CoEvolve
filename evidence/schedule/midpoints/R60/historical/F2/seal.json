@@ -1,0 +1,43 @@
+{
+  "cohort_sha256": "e80fa597a8f7de76a7adf7af755a2b79cff5d15a7650c066c8e204e58ce08e11",
+  "input_sha256": "aa75e0bcc2377588fcc9c294c487ec23dafc167e637b0b31d76e5c82b591afd7",
+  "split": "test",
+  "masks": [
+    "both"
+  ],
+  "windows": 1010,
+  "forecaster": "76e7f22bc2d635dd220b0493cbff9c03ae1bad9badcad74b362eb0a4e3add70f",
+  "sources": {
+    "native": {
+      "content_sha256": "00e9a8461b946561f6dbfc44e5881994d074ddc8e68791ca7febeec0c81cf786",
+      "config_sha256": "75445a729785308ad4da68065cc8927b36e02617f14e717302237ba3d6d2544c",
+      "sampling": {
+        "engine": "vllm",
+        "input_sha256": "0ebbb5933101b25e03a7c65395bd8b756d531b4fb680ab8cc18fc0c1c0f83b6b",
+        "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "adapter_revision": "07fbce13fa50d876679fc36e9fa342afeb71a3d8a29ea9a1e1c652ecc11e685e",
+        "max_model_len": 16384,
+        "max_tokens": 256,
+        "n": 5,
+        "dtype": "bfloat16",
+        "temperature": 1.0
+      }
+    },
+    "empty": {
+      "content_sha256": "681600aea2d52a23ae2f77d4260fdc3a9a799d68915991eb1111803983d619e3",
+      "config_sha256": "4e8437a5c7ff5a7beb0f2ed47338b8b778de0117f9dbfded953a2532182ffbf5",
+      "sampling": {
+        "engine": "vllm",
+        "input_sha256": "865988ec8f99e2a8cac20f6755f46a8f344c830d80aff032b28d43a1e5e74485",
+        "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "adapter_revision": "07fbce13fa50d876679fc36e9fa342afeb71a3d8a29ea9a1e1c652ecc11e685e",
+        "max_model_len": 16384,
+        "max_tokens": 256,
+        "n": 5,
+        "dtype": "bfloat16",
+        "temperature": 1.0
+      }
+    }
+  },
+  "predictions_sha256": "1d0b516809ffb51034c63b670d41e5e20e26d06be07a69b95c2ce2b5dfb68ba6"
+}

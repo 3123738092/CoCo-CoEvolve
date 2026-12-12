@@ -1,0 +1,23 @@
+{
+  "anchors_per_window": 8,
+  "candidates_per_window": 8,
+  "judge": "F0",
+  "r0": {
+    "config_sha256": "edfef76c852d8ed381699c69682e27a21ecd787abce30088f708b0f0aa331461",
+    "f0_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+    "label_reads": 0,
+    "optimizer_updates": 0,
+    "qwen_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "r0_adapter_sha256": "1fc85bf59ca5a3ee0b32bb417f0515fc37f534c68ace3b6c2669b1251f5a8742",
+    "r0_weights_sha256": "96711adaa1995d630036a366db6de193d13f1173131d372c7bd4eb5d90ce994d",
+    "seed": 42,
+    "state_sha256": "b67a36442fd1b4e1192a5c0aace1d807f0584d6b85cca2c476f84312c3dd061e",
+    "step": 0
+  },
+  "r1_weights": {
+    "group_mc": "1ce9bf771ef769c5b6c2e17258e916c814a7264e88a8aa1a0327a61e260815d7",
+    "single_matched": "faf823d0b8a587c1265c755b177d7155f8cbaf9b99ec2c07330f207d6c27edae"
+  },
+  "sample_sha256": "5a339226ef1900b326fb81f7c24b6aa5fc2984b523e42581155c69c023895280",
+  "windows": 4
+}

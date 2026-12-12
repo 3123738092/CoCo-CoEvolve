@@ -1,0 +1,12 @@
+{
+  "step": 0,
+  "seed": 42,
+  "r0_adapter_sha256": "1fc85bf59ca5a3ee0b32bb417f0515fc37f534c68ace3b6c2669b1251f5a8742",
+  "r0_weights_sha256": "96711adaa1995d630036a366db6de193d13f1173131d372c7bd4eb5d90ce994d",
+  "state_sha256": "b67a36442fd1b4e1192a5c0aace1d807f0584d6b85cca2c476f84312c3dd061e",
+  "config_sha256": "edfef76c852d8ed381699c69682e27a21ecd787abce30088f708b0f0aa331461",
+  "qwen_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "f0_revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+  "optimizer_updates": 0,
+  "label_reads": 0
+}

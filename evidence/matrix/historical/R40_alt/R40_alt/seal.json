@@ -1,0 +1,30 @@
+{
+  "cohort_sha256": "e80fa597a8f7de76a7adf7af755a2b79cff5d15a7650c066c8e204e58ce08e11",
+  "input_sha256": "aa75e0bcc2377588fcc9c294c487ec23dafc167e637b0b31d76e5c82b591afd7",
+  "split": "test",
+  "masks": [
+    "both"
+  ],
+  "windows": 1010,
+  "forecaster": "e6a451557380a03023322c682c7fd242a52cbc4b37ccfabf9e01f32110f80e7b",
+  "sources": {
+    "native": {
+      "content_sha256": "5eb5f422879a100bcd8581c0a82f5f22c1e29f4c93155658c2af62917b322cb5",
+      "config_sha256": "97672be86594047ce1770b006721c9cf60800a1d078fafe8f06592aa028e4380",
+      "sampling": {
+        "engine": "vllm",
+        "input_sha256": "0ebbb5933101b25e03a7c65395bd8b756d531b4fb680ab8cc18fc0c1c0f83b6b",
+        "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "adapter_revision": "2ec0e9f269f05bddcf33f652897ddf98a7ca087fccf206f428b94a9f590d9829",
+        "max_model_len": 8192,
+        "max_tokens": 256,
+        "n": 5,
+        "dtype": "bfloat16",
+        "temperature": 1.0,
+        "max_num_seqs": 32,
+        "max_num_batched_tokens": 8192
+      }
+    }
+  },
+  "predictions_sha256": "6f549c193cf7f8ef682c2574363f999ccff052b853576f95b780368d68f344d7"
+}

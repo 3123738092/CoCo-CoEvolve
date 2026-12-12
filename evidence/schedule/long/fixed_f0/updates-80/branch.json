@@ -1,0 +1,27 @@
+{
+  "start_step": 60,
+  "target_step": 80,
+  "judge": "F0",
+  "parent_weights_sha256": "ac1a90df9a552e928825616cb93a705c795c001a04a3211dc6e2d8c3fe04eba5",
+  "judge_adapter_sha256": null,
+  "optimizer_sha256": "982f9a5f083bbd885d3e8a070c0ca09c705fb648339fada29c3da0e61341ff16",
+  "protocol": {
+    "group_size": 8,
+    "prompts_per_step": 4,
+    "rollout_microbatch": 2,
+    "max_new_tokens": 256,
+    "learning_rate": 1e-06,
+    "seed": 42,
+    "beta": 0.0,
+    "clip": 0.2,
+    "policy_epochs": 1
+  },
+  "train_freeze": {
+    "input_sha256": "11b9ad0bc5344eba700c89d69e3598eba4efbc162737b2b8fefc4515c7ea0916",
+    "labels_sha256": "3f4958293642b3643d18e716ad499855ea6bb3641945c664ef25d863bea9df34",
+    "counts": {
+      "train": 5110
+    }
+  },
+  "reward": "CoCo Eq7 M-only"
+}

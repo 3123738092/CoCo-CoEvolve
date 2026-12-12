@@ -1,0 +1,5 @@
+# Preserve byte-level provenance when cloning to Windows.
+evidence/** -text
+experiments/** -text
+report/** -text
+*.pdf binary

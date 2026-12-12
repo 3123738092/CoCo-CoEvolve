@@ -1,0 +1,116 @@
+{
+  "development": {
+    "fixed_F4": {
+      "n": 418,
+      "means": {
+        "native/both": 0.6481931494584335,
+        "empty/both": 0.6606780661097095,
+        "native/M": 0.6458094273971358,
+        "empty/M": 0.6496228366417285
+      },
+      "scores_sha256": "3a0de49cb9849ce310e42337e325c1d2f24d8ba989b9796c3c0dc0b97b5e4a7a",
+      "forecaster": "f9cb6697f1166ee1c7ddd6b2810a6db9a24610713e7160f844cf358a18704be5"
+    },
+    "fixed_updated_F": {
+      "n": 418,
+      "means": {
+        "native/both": 0.6478742183999356,
+        "empty/both": 0.6567165585195948,
+        "native/M": 0.6447562212233598,
+        "empty/M": 0.6479688456452004
+      },
+      "scores_sha256": "ba3f2c753338766e964cf02e2921e87a26ba5206fbca98d9155692117ea07757",
+      "forecaster": "ad1057c0b8d2cddad6f4ac2a26ad25b37b7cace1d5c5442f7e2689f48f770296"
+    },
+    "switch_F4": {
+      "n": 418,
+      "means": {
+        "native/both": 0.649933690918978,
+        "empty/both": 0.6610106007209586,
+        "native/M": 0.6466096560034574,
+        "empty/M": 0.649608653819545
+      },
+      "scores_sha256": "c64778786f254575a4dcd8e165920890119f81685c05236cf0646f99a4e7dcf1",
+      "forecaster": "f9cb6697f1166ee1c7ddd6b2810a6db9a24610713e7160f844cf358a18704be5"
+    },
+    "switch_updated_F": {
+      "n": 418,
+      "means": {
+        "native/both": 0.6497466299951911,
+        "empty/both": 0.6582566360058038,
+        "native/M": 0.6459182244039695,
+        "empty/M": 0.6484444375071177
+      },
+      "scores_sha256": "ba2395eac73c26fa2e7fa667d4cec43bad0a173944f03443995b9de56611e582",
+      "forecaster": "56ae641a1089eed5e7f43a3c9b3edf66ea61fe742a8ebd72fb6a22e8d345bdf2"
+    },
+    "start": {
+      "n": 418,
+      "means": {
+        "native/both": 0.6484660834114839,
+        "empty/both": 0.6609823241392149,
+        "native/M": 0.6469662348954425,
+        "empty/M": 0.6496123612296754
+      },
+      "scores_sha256": "4981be819734ccc3a47eb82cd6e743e895b6f65836e729a7b64ed0fa0bb28fe7",
+      "forecaster": "f9cb6697f1166ee1c7ddd6b2810a6db9a24610713e7160f844cf358a18704be5"
+    }
+  },
+  "historical": {
+    "fixed_F4": {
+      "n": 1010,
+      "means": {
+        "native/both": 0.8912795229021943,
+        "empty/both": 0.8936799940520671,
+        "native/M": 0.8837941340014034,
+        "empty/M": 0.8873979128008967
+      },
+      "scores_sha256": "171a6dd2ebf1661f8a93ce4cb20802f7ca31499413cdb4f88fe2c721a8986d67",
+      "forecaster": "f9cb6697f1166ee1c7ddd6b2810a6db9a24610713e7160f844cf358a18704be5"
+    },
+    "fixed_updated_F": {
+      "n": 1010,
+      "means": {
+        "native/both": 0.8825943781579567,
+        "empty/both": 0.8853458523389344,
+        "native/M": 0.8794503356507619,
+        "empty/M": 0.8826241376738827
+      },
+      "scores_sha256": "92eb3e4b34a28f06bf69895858910e6287b1ea422e21225f1ac03959ca82d08c",
+      "forecaster": "ad1057c0b8d2cddad6f4ac2a26ad25b37b7cace1d5c5442f7e2689f48f770296"
+    },
+    "switch_F4": {
+      "n": 1010,
+      "means": {
+        "native/both": 0.8901842913842292,
+        "empty/both": 0.8928359975164121,
+        "native/M": 0.8829049771404709,
+        "empty/M": 0.8869653490791416
+      },
+      "scores_sha256": "dd97f95575f91dfa50dc790916590bda6ff6c55819a01dc1bff51694399ad5df",
+      "forecaster": "f9cb6697f1166ee1c7ddd6b2810a6db9a24610713e7160f844cf358a18704be5"
+    },
+    "switch_updated_F": {
+      "n": 1010,
+      "means": {
+        "native/both": 0.8833184577996933,
+        "empty/both": 0.8861182317867535,
+        "native/M": 0.8792906082376154,
+        "empty/M": 0.8827692429332067
+      },
+      "scores_sha256": "dc1ff55f4120d3e144d25a1af656332ab860295043f13c34cb257b5d01390387",
+      "forecaster": "56ae641a1089eed5e7f43a3c9b3edf66ea61fe742a8ebd72fb6a22e8d345bdf2"
+    },
+    "start": {
+      "n": 1010,
+      "means": {
+        "native/both": 0.889584828452016,
+        "empty/both": 0.8934103830846188,
+        "native/M": 0.882527527946063,
+        "empty/M": 0.8872385491202882
+      },
+      "scores_sha256": "3590519b426e29aef30bafe6fb7a51a16538f72ec55524a6d686d7fc402fab5e",
+      "forecaster": "f9cb6697f1166ee1c7ddd6b2810a6db9a24610713e7160f844cf358a18704be5"
+    }
+  }
+}

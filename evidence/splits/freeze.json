@@ -1,0 +1,551 @@
+{
+  "protocol": "global_complete_target_chronology",
+  "test_without_exact_earlier_event_repeats": {
+    "CommodityPrice/CropsAndStaples": 47,
+    "CommodityPrice/EnergyAndFuels": 45,
+    "CommodityPrice/LivestockAndFoodProducts": 50,
+    "CommodityPrice/RawMaterialsAndConstruction": 49,
+    "CommodityPrice/SpecialtyAndAdvancedMaterials": 20,
+    "CommodityPrice/StrategicAndHighValueMaterials": 56,
+    "Currency": 78,
+    "SearchTrend/arts": 15,
+    "SearchTrend/climate": 27,
+    "SearchTrend/economy": 28,
+    "SearchTrend/electronic_technology": 29,
+    "SearchTrend/finance": 27,
+    "SearchTrend/pets": 28,
+    "SearchTrend/public_health": 30,
+    "SearchTrend/public_policy": 29,
+    "SearchTrend/science": 26,
+    "SearchTrend/shopping": 25,
+    "SearchTrend/society": 21,
+    "SearchTrend/traffic": 22
+  },
+  "source_series": 190,
+  "unique_target_timestamps": 67944,
+  "counts": {
+    "train": 5110,
+    "validation": 1152,
+    "test": 1010,
+    "exclude_boundary": 834
+  },
+  "domains": {
+    "CommodityPrice/CropsAndStaples": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 492,
+        "validation": 110,
+        "test": 105,
+        "exclude_boundary": 17
+      },
+      "series": {
+        "train": 11,
+        "validation": 11,
+        "test": 11,
+        "exclude_boundary": 11
+      },
+      "test_series_seen_in_train": 11
+    },
+    "CommodityPrice/EnergyAndFuels": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 461,
+        "validation": 97,
+        "test": 95,
+        "exclude_boundary": 18
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "CommodityPrice/LivestockAndFoodProducts": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 468,
+        "validation": 90,
+        "test": 88,
+        "exclude_boundary": 20
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "CommodityPrice/RawMaterialsAndConstruction": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 433,
+        "validation": 96,
+        "test": 96,
+        "exclude_boundary": 17
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "CommodityPrice/SpecialtyAndAdvancedMaterials": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 288,
+        "validation": 79,
+        "test": 71,
+        "exclude_boundary": 10
+      },
+      "series": {
+        "train": 8,
+        "validation": 8,
+        "test": 8,
+        "exclude_boundary": 8
+      },
+      "test_series_seen_in_train": 8
+    },
+    "CommodityPrice/StrategicAndHighValueMaterials": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 502,
+        "validation": 99,
+        "test": 95,
+        "exclude_boundary": 19
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "Currency": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 530,
+        "validation": 100,
+        "test": 100,
+        "exclude_boundary": 10
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/arts": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 37,
+        "test": 27,
+        "exclude_boundary": 57
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 9,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 9
+    },
+    "SearchTrend/climate": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/economy": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/electronic_technology": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/finance": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/pets": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/public_health": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/public_policy": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 176,
+        "validation": 44,
+        "test": 33,
+        "exclude_boundary": 66
+      },
+      "series": {
+        "train": 11,
+        "validation": 11,
+        "test": 11,
+        "exclude_boundary": 11
+      },
+      "test_series_seen_in_train": 11
+    },
+    "SearchTrend/science": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/shopping": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/society": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    },
+    "SearchTrend/traffic": {
+      "validation_start": "2025-04-01",
+      "test_start": "2025-10-01",
+      "counts": {
+        "train": 160,
+        "validation": 40,
+        "test": 30,
+        "exclude_boundary": 60
+      },
+      "series": {
+        "train": 10,
+        "validation": 10,
+        "test": 10,
+        "exclude_boundary": 10
+      },
+      "test_series_seen_in_train": 10
+    }
+  },
+  "input_sha256": "aa75e0bcc2377588fcc9c294c487ec23dafc167e637b0b31d76e5c82b591afd7",
+  "labels_sha256": "05dbe37101e1725e6288dc45674b3226439e8b03c6ce184dd93c629dd0f3f0a6",
+  "source_file_sha256": {
+    "CommodityPrice/CropsAndStaples/barley_inr_t_96_12_12_10events.json": "d129cba7c82c5e07c01d29ea4953b6771b5ee8cf93a2337ae447fbdba38a7a3b",
+    "CommodityPrice/CropsAndStaples/canola_cad_t_96_12_12_10events.json": "b0e4000e74e61284193d514ceb32f5d1c9cd993eeb17166528bd66d627bbeebd",
+    "CommodityPrice/CropsAndStaples/cocoa_usd_t_96_12_12_10events.json": "42763fc315698b4ec6e2e9553bcacb45ac4418e1f3f1235915900d8363efccae",
+    "CommodityPrice/CropsAndStaples/cotton_usd_lbs_96_12_12_10events.json": "6bc68d6660cb28338e8c67d91eafa438793b14d6617d9d8d6a896b32ca376f5e",
+    "CommodityPrice/CropsAndStaples/diammonium_usd_t_96_12_12_10events.json": "b8040aa61722227f8995afff723e71381d95e0843f4681ff8f522a9231070401",
+    "CommodityPrice/CropsAndStaples/oat_usd_bu_96_12_12_10events.json": "648b5d8c3eda4d6a2f48c6a649b44183819aaa966b1dde2b13e263727ff73203",
+    "CommodityPrice/CropsAndStaples/potatoes_eur_100kg_96_12_12_10events.json": "492f6c8b338ef3c172b37715d85f73bd7857bb04caefd5b0147aa629d9f146c3",
+    "CommodityPrice/CropsAndStaples/rice_usd_cwt_96_12_12_10events.json": "890e7f5ef3ee1f54e9a9a53173ce26aad5d0bb7ff367521a1df59efe05af30ab",
+    "CommodityPrice/CropsAndStaples/sugar_usd_lbs_96_12_12_10events.json": "e6c3efdc470ba1c494ce71d35f5373c57885d2ff0e8c4a0b56905e8afe669842",
+    "CommodityPrice/CropsAndStaples/urea_usd_t_96_12_12_10events.json": "1f4af7d5c6233b7668437ef614c2dd5577b78e8e1a03b1965b83d3fef81cc279",
+    "CommodityPrice/CropsAndStaples/wheat_usd_bu_96_12_12_10events.json": "c8bbfe28e64bc2ba59190b2af22c4e4e9a4df2935256569b1de0a1ea29041852",
+    "CommodityPrice/EnergyAndFuels/bitumen_cny_t_96_12_12_10events.json": "6ab190df3eca8a9908890bfa064c1ce8e60c0b64a184024d16df0829bad860ac",
+    "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events.json": "c4aa1710d2968c52d0ef85ec0e864e60d58b7ed07b473477f1ff52f851847594",
+    "CommodityPrice/EnergyAndFuels/coal_usd_t_96_12_12_10events.json": "9beccffbe90f9f36b7cdbefd58699dc1cd6abcc866df87aec1f563712cb7733c",
+    "CommodityPrice/EnergyAndFuels/ethanol_usd_gal_96_12_12_10events.json": "2b1c04604265c5034d0c6cfe92705ae664fd850dc2e1d0d387c711a004d5f4ea",
+    "CommodityPrice/EnergyAndFuels/gasoline_usd_gal_96_12_12_10events.json": "1586e6dde639024d616c85f22a7adf427e15bed5a936423b3f9c022820f7847c",
+    "CommodityPrice/EnergyAndFuels/methanol_cny_t_96_12_12_10events.json": "30a9b45b656f32cd7e3d2c0441d09d0a93d33d8f7141b5f2ca026a02090b43a5",
+    "CommodityPrice/EnergyAndFuels/naphtha_usd_t_96_12_12_10events.json": "32c3df581425acf73949a6fdb173b13d36e112fb3681b6c46bfbeacc59ee25fb",
+    "CommodityPrice/EnergyAndFuels/propane_usd_gal_96_12_12_10events.json": "1022b504f2fadafdf152815a1a44076934ec6a47f865486c86043edce3d51d64",
+    "CommodityPrice/EnergyAndFuels/rapeseed_eur_t_96_12_12_10events.json": "a71c8f78941e183405e39464a73207508ee78fee1ac455edbdeb3fa49cba1bdb",
+    "CommodityPrice/EnergyAndFuels/uranium_usd_lbs_96_12_12_10events.json": "b24906780b44951123cfde84b76249470176cec0d41d95e23e94d30f5fcb053c",
+    "CommodityPrice/LivestockAndFoodProducts/beef_brl_kg_96_12_12_10events.json": "9efd5e23b590d6943f0eb82f7495ff1d375efc5683ed3f43800cff0adf77eccf",
+    "CommodityPrice/LivestockAndFoodProducts/butter_eur_t_96_12_12_10events.json": "c7e654eb682b2d94d029d2c7899e264fe9e9d5f891213ca117d58de6bf0c83b2",
+    "CommodityPrice/LivestockAndFoodProducts/cheese_usd_lbs_96_12_12_10events.json": "fbe3f5a3e0deab88151b5e24d2de809a27852668b85cdc8f82644f67e0a86fd5",
+    "CommodityPrice/LivestockAndFoodProducts/coffee_usd_lbs_96_12_12_10events.json": "9140653ded339f343c04cb8501d855c2739e50d0dc9f9e3cd4557d203ada6c24",
+    "CommodityPrice/LivestockAndFoodProducts/corn_usd_bu_96_12_12_10events.json": "afa38396ec16e9ca21d292724352330019474cd92337fddd42cc405233777d5d",
+    "CommodityPrice/LivestockAndFoodProducts/milk_usd_cwt_96_12_12_10events.json": "6326f8b039ab4f09d27aaaae89819efc3335dfae07c03a27307de8504d103122",
+    "CommodityPrice/LivestockAndFoodProducts/poultry_brl_kgs_96_12_12_10events.json": "2bfc748e5b98a320fbac3070bca6fe148dce12791cfcf5c7002d5ff3b0c412b9",
+    "CommodityPrice/LivestockAndFoodProducts/salmon_nok_kg_96_12_12_10events.json": "31b0763faeec5ab2e8b24517d4258a2a2f444087b50cffff20833f9b48dbe2fa",
+    "CommodityPrice/LivestockAndFoodProducts/soybeans_usd_bu_96_12_12_10events.json": "721bf55d50e39cd4d0950c69eaa887e8626a8bbfb0be6c6e1f5e1913b3b6c7df",
+    "CommodityPrice/LivestockAndFoodProducts/wool_aud_100kg_96_12_12_10events.json": "34d78be546075565737c9120b8deefd80bc3d5db4af234f24b7de3373737db2c",
+    "CommodityPrice/RawMaterialsAndConstruction/aluminum_usd_t_96_12_12_10events.json": "b3b2011c214912a54bff386c65c7710f39de214cb0fa01766fa0de7b9d4a76d8",
+    "CommodityPrice/RawMaterialsAndConstruction/copper_usd_lbs_96_12_12_10events.json": "e5c5148e0762244c5f7c7ef358478f2190cc56c41395e783e15b85f7ff96b2af",
+    "CommodityPrice/RawMaterialsAndConstruction/lead_usd_t_96_12_12_10events.json": "4d7df62108e69efbb7a53e59020d9a92d861680abc1eaefbff79ab8043767a01",
+    "CommodityPrice/RawMaterialsAndConstruction/lumber_usd_1000_board_feet_96_12_12_10events.json": "2a3a6c36fb38284838b45675e3b58d1ad06d190ef6410b12909088457b00107a",
+    "CommodityPrice/RawMaterialsAndConstruction/polyethylene_cny_t_96_12_12_10events.json": "07184490f5aeaf2432cdb428117bc180b10a3df52fd551b757cd2b6d2b8f83fe",
+    "CommodityPrice/RawMaterialsAndConstruction/polypropylene_cny_t_96_12_12_10events.json": "78dd44204af16e3c6b8c51bf4379630b8f364a48ed73a762ce25b295eea7637b",
+    "CommodityPrice/RawMaterialsAndConstruction/rubber_usd_cents_kg_96_12_12_10events.json": "d5617be042b5949081d414b7677eda4d6859a0c8f1badd4ca2d4434e5684fe1d",
+    "CommodityPrice/RawMaterialsAndConstruction/steel_cny_t_96_12_12_10events.json": "2da18151200a5265423f22a559b2e9a0115edcbab764bb0d74b815bbf5afe434",
+    "CommodityPrice/RawMaterialsAndConstruction/tin_usd_t_96_12_12_10events.json": "85be723ecea16568cc472aeaa0a6f4362a7ce44aa88eb51938316739b15f8554",
+    "CommodityPrice/RawMaterialsAndConstruction/zinc_usd_t_96_12_12_10events.json": "20db99cb1b3c09f42cab7cf1caa750903e7b556abb619bd7fcb0deb8597d70d1",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/gallium_cny_kg_96_12_12_10events.json": "06d48d6e63b323d238a7d835f9b5c6a23e781f5244bb6797b00eb23f973e19ea",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/germanium_cny_kg_96_12_12_10events.json": "d5b70fba11ba6f17d9cd69365b21e1ababfefafab6267f2ffc570f12b18bd16f",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/indium_cny_kg_96_12_12_10events.json": "b6503a561c14930e4bd94e546584a736cf7fcc68af3207e5cc10c782debeed76",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/magnesium_cny_t_96_12_12_10events.json": "3d04eeecaaaf1813c3d7372359e995db22072b20dd0745bf7d964915ae1e937d",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/molybdenum_cny_kg_96_12_12_10events.json": "6c527d1710dc4b62b0f045752e157b62098666f46fe802623b2abebaf277078b",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/polyvinyl_cny_t_96_12_12_10events.json": "c7adb9e69e9c17a4288a658cc8dd53a7ff8f3df8677becd1ccbae72bfde7b49e",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/tellurium_cny_kg_96_12_12_10events.json": "a5afbcaf4af51c6cbad8edb7cbc65337cef923adbd4d93a34bcac15ddd864ed2",
+    "CommodityPrice/SpecialtyAndAdvancedMaterials/titanium_cny_kg_96_12_12_10events.json": "99bd85812b3ae7557a9f7b45c5d83c59800272e875836f6a02563c37c23d83b2",
+    "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events.json": "ab60daca78d6ba65100e1e62d7dd2ac333a8fb6e805d1045de14bf91cf8b4e12",
+    "CommodityPrice/StrategicAndHighValueMaterials/gold_usd_t_oz_96_12_12_10events.json": "61fe81060caadc83afc69f080c6529d4f3772715f67c83a26abb21f427feef67",
+    "CommodityPrice/StrategicAndHighValueMaterials/lithium_cny_t_96_12_12_10events.json": "389842af89c8be1de2c6d5247f951fcf68d7a40ec474fd1e0de8844f32978a1e",
+    "CommodityPrice/StrategicAndHighValueMaterials/manganese_cny_mtu_96_12_12_10events.json": "ef4b8dd28b94c901e0c8c335feb8e195c97082491f3d9e335de09161a12e8cfc",
+    "CommodityPrice/StrategicAndHighValueMaterials/neodymium_cny_t_96_12_12_10events.json": "f7b05444f2c45f7e7addf597cb948dec196de29e3f922c804cde9da8f882d7d1",
+    "CommodityPrice/StrategicAndHighValueMaterials/nickel_usd_t_96_12_12_10events.json": "d9e2d3cdf84e3b564461092e5231c27031e558b1b2dc2a1da9b227a1245bf986",
+    "CommodityPrice/StrategicAndHighValueMaterials/palladium_usd_t_oz_96_12_12_10events.json": "ec533e4dc82cacde8b7a721858b14350b190cdb8c726d88c3edccf772baae8e3",
+    "CommodityPrice/StrategicAndHighValueMaterials/platinum_usd_t_oz_96_12_12_10events.json": "23f73ce9d1df3ece4ad12ab2467ee733e5ac606f2b62667fd7ef5c8c1d6780f8",
+    "CommodityPrice/StrategicAndHighValueMaterials/rhodium_usd_t_oz_96_12_12_10events.json": "a988350f8ae7766b3ac0140810485828dea20f8b3bca1938b5ce71ba27d5845b",
+    "CommodityPrice/StrategicAndHighValueMaterials/silver_usd_t_oz_96_12_12_10events.json": "7ad7d3dde89f294664f8d3097fbf2ee1d98afcd5522f2ebfe7b306e2379802d6",
+    "Currency/usdtoaud_exchangerate_96_12_12_10events.json": "408d6b35c5e79b567982054eddebfdff635f0fa5584334c6bba4213467c001c7",
+    "Currency/usdtobrl_exchangerate_96_12_12_10events.json": "a4e8913810148fff125bede8f93ae3a63769b8cacfcdcff9532e2e49fd827d7a",
+    "Currency/usdtocad_exchangerate_96_12_12_10events.json": "b1d2404cfdbd8e9b60426d6107887b002386df463aede959c7c4b2a42bfaf9ae",
+    "Currency/usdtochf_exchangerate_96_12_12_10events.json": "7d30f67d7b943635556d8fd5743571a9766a238b59b981ec92782ef28f20114f",
+    "Currency/usdtogbp_exchangerate_96_12_12_10events.json": "74eaa431cac3208b93d56a0c1f84712e3254f2f6cd089f4d7d920d2d0eb329ba",
+    "Currency/usdtohkd_exchangerate_96_12_12_10events.json": "4ee3e2f5040623df17d147dd26911fff3b3ce00459127b5526291a41fb20cb3b",
+    "Currency/usdtoinr_exchangerate_96_12_12_10events.json": "8778ea8d2946ef806ab94f0a7fe99f74c37a604efc1829b39945783a8e0006cf",
+    "Currency/usdtokrw_exchangerate_96_12_12_10events.json": "e9988b2ecb65102b7b6e44c6a5a228c818447390ad387434a0e7b23c45d5194e",
+    "Currency/usdtomxn_exchangerate_96_12_12_10events.json": "dc1709681545692198df27e428f0ef88b30c5262674ab9ca3dcc7b2e8d2a4734",
+    "Currency/usdtosgd_exchangerate_96_12_12_10events.json": "30c07899ea782df98af2e58df7998625da57df24c23c4a84f5fdb00a602605b7",
+    "SearchTrend/arts/art_exhibitions_96_12_4_10events.json": "4edeb647f429dbd1c8341b25931da3da69f032eb574d65805cf032bf234e8aa0",
+    "SearchTrend/arts/broadway_shows_96_12_4_10events.json": "0e8c20fc9662cebf99a03ac490ee795c6b158ae0ee7572b4263d2de350232f44",
+    "SearchTrend/arts/comic_con_96_12_4_10events.json": "5b2b24944d13ac61e564c603bed996c50e78f923fca5f0b8469a449b935031f6",
+    "SearchTrend/arts/esports_96_12_4_10events.json": "f33756d52c9c75def07c7aa915fa070fd096e5f892ff0eb140953be4c218c859",
+    "SearchTrend/arts/film_festivals_96_12_4_10events.json": "d85481abf7ab03e515b98a40cff11952a6fa89fe1cc6f7ee10210c174b9bbfa9",
+    "SearchTrend/arts/food_wine_festivals_96_12_4_10events.json": "acac3f026b40889c76adfc43fa317579f03f7d94ea2ecf13445a5c1dbb124166",
+    "SearchTrend/arts/major_league_baseball_96_12_4_10events.json": "d6489ab8cd012a2a9cc626e0e6c01830d61e2f9c5b10f29ab62530b0836733a4",
+    "SearchTrend/arts/music_festivals_96_12_4_10events.json": "a1c4b0c91c3d93c49242a0c260634b88d0d0a7e9d34bd1a5863e093b60c3954e",
+    "SearchTrend/arts/national_basketball_association_96_12_4_10events.json": "9bb776122dc06fd55391227c1b76f29134135f1d9bbcec42f7305f18946dbf8b",
+    "SearchTrend/arts/national_football_league_96_12_4_10events.json": "6216609eaafe84188bbfa4819628ef585f09a5fb847f65276e4dd85e708489a6",
+    "SearchTrend/climate/deforestation_96_12_4_10events.json": "6d3255bfca502fbefa15d43bc173b74d39bb78ae69ed3a4a615494644522e787",
+    "SearchTrend/climate/drought_96_12_4_10events.json": "cab20ac52250301656f12a629d6444c2412d878907dc43b1c3876b06d0445f85",
+    "SearchTrend/climate/endangered_species_96_12_4_10events.json": "ee34042c0ddbf5d62e5a4131d14ff4e2012d11d2a7cd36faf8f7a855ab3fb72b",
+    "SearchTrend/climate/flooding_96_12_4_10events.json": "cea4e022127ed3f4cbb48b8a7e3560665a4f106c158175e85aa01d32378a8d0d",
+    "SearchTrend/climate/global_warming_96_12_4_10events.json": "e7e746ccbe5974a2687a2a431be025b31ed4dea05fefc8571757785355c8cd1a",
+    "SearchTrend/climate/heatwave_96_12_4_10events.json": "6eef056be499d7173691349bf577983949a1d96593d6245b083becae5b857d06",
+    "SearchTrend/climate/heavy_rainfall_96_12_4_10events.json": "e320c0868e12d0983e35273f89830f174d1991bc467f4a21e71872eb605173fb",
+    "SearchTrend/climate/marine_pollution_96_12_4_10events.json": "f5375e2566783663c005c1d42d00b9a4316075a70c0cade6bcfd0a071d9f894d",
+    "SearchTrend/climate/sustainable_fashion_96_12_4_10events.json": "6c6c0434d1d86022ca7c4bfe8fe154193c4c7c3eedc24cb388edb840fe722b33",
+    "SearchTrend/climate/water_scarcity_96_12_4_10events.json": "204b8d2289c0d25422b53f093b80069c2dc6368622e92043bba719134a3f96ca",
+    "SearchTrend/economy/cost_of_living_96_12_4_10events.json": "de5d74d00b93e38fadd97d43592aae0b447337eeced538c67c09a8ce95838732",
+    "SearchTrend/economy/federal_budget_deficit_96_12_4_10events.json": "0c4d2b03d344ab97e93c1ccb54ede68a2d2f912339c3fd776369ed8cba512fe0",
+    "SearchTrend/economy/government_spending_96_12_4_10events.json": "42c271d836506570dfa45873cdec143599304cddc4d8096cac33b7f2d935f87f",
+    "SearchTrend/economy/healthcare_costs_96_12_4_10events.json": "05f0ac98ccfe6db756fe845b68250efa1135c289b789a371e4afd9d321e49f39",
+    "SearchTrend/economy/inflation_96_12_4_10events.json": "b626c324453ff1c776392fb6ae3476005a58baea0760230d7cfa813b4ee2d8b5",
+    "SearchTrend/economy/international_trade_96_12_4_10events.json": "b8e2d71dbc93db2aa85252b78d3f8a71324d8e4b241980194151405ec2a3975f",
+    "SearchTrend/economy/minimum_wage_96_12_4_10events.json": "6d836173e44ebd8df09ee845493cce46dfd8606cb8c8ec3936f1530d0d1c760a",
+    "SearchTrend/economy/student_loans_96_12_4_10events.json": "3dd64b9bcecf97481cbaafde7e440504107df0fc7f547305628ae4762037523b",
+    "SearchTrend/economy/taxes_96_12_4_10events.json": "3f0bcb330ca4eb9853e3bc43c518e14418c3dab13c0339e191d84a69cf8d5800",
+    "SearchTrend/economy/unemployment_rate_96_12_4_10events.json": "703e166776a298b20c6d2507b0dbd33eced4fb3cffe0d6b5e3e30acced48f2dc",
+    "SearchTrend/electronic_technology/alphabet_96_12_4_10events.json": "1e149d6cafede7402d265396ce803a72c6f459e11c8d80a5ab28602da540895f",
+    "SearchTrend/electronic_technology/amazon_96_12_4_10events.json": "cbb51a2e05ec92eba014db3435497d97b29a570e8c02c1e6889516695dff447e",
+    "SearchTrend/electronic_technology/apple_inc_96_12_4_10events.json": "0ed4e984d2ffb02409b6ac71a795084bca04128ef24331ea6e5337beb65d36e1",
+    "SearchTrend/electronic_technology/artificial_intelligence_96_12_4_10events.json": "61c5bb43c1c8b6869b654eada2978c6791b75203511cf2f525ec83d137abd801",
+    "SearchTrend/electronic_technology/consumer_electronics_96_12_4_10events.json": "8403aef655a20c2127922d9e366c813a46cf4993c992538635577b287ee426ce",
+    "SearchTrend/electronic_technology/drones_96_12_4_10events.json": "95eae299f0210528eab2fcf3740769fd90a83599448e43a65dcf45973da6f6b7",
+    "SearchTrend/electronic_technology/meta_platforms_96_12_4_10events.json": "a3bb4f5d5694a8bab4d7a9241aae31725a083ad50a74b95eeef66cf6bf1a76ae",
+    "SearchTrend/electronic_technology/microsoft_96_12_4_10events.json": "2ec0fda11d38cc38392e01a3f068b6d2691c7d72d0a2e1bb9160d063a3f57e15",
+    "SearchTrend/electronic_technology/nvidia_96_12_4_10events.json": "fef98ca92d21a410a038753305b9c088df0d9c31c8674237ae54b3397dc4bd46",
+    "SearchTrend/electronic_technology/robotics_96_12_4_10events.json": "bd55a5cba13c04198e60b57fa16eaee07af2c623b95138da8167c6085fbfbcbe",
+    "SearchTrend/finance/asset_management_96_12_4_10events.json": "71c99d149edb59cc5dd71b1fbd3fef40373e15bfe45e5f664bbe38fa3fecd19c",
+    "SearchTrend/finance/cryptocurrency_96_12_4_10events.json": "b2b0702716467593fa8e5e81e053a13d990b15998fd176f5bdc0b13d9e0e5692",
+    "SearchTrend/finance/financial_regulation_96_12_4_10events.json": "3b47503df76bad5a706a337cdc75aa86e2e6f767f9c2c8782c5f9d64df217a79",
+    "SearchTrend/finance/goldman_sachs_96_12_4_10events.json": "e208db906ef46fa58b3388312183e59150f33c403ee46b9741af392c52ce3f1c",
+    "SearchTrend/finance/hedge_funds_96_12_4_10events.json": "41ea2df2e79776e3f563b98f4f784c4625a0bee2e38c2c132d8e82c8d99edcec",
+    "SearchTrend/finance/investment_banking_96_12_4_10events.json": "139fee0bb9e030055fd6a435727838633588feb7253f75669055ddee7e25ed2c",
+    "SearchTrend/finance/mortgage_rates_96_12_4_10events.json": "024de46dac6d03957e328b3d88f40855c5d6df4295b53b0f651c59b277d70964",
+    "SearchTrend/finance/private_equity_96_12_4_10events.json": "a38da4b416715e67737bc347074aecc36f01c01c7094462044fc9a7e1f650263",
+    "SearchTrend/finance/stock_market_96_12_4_10events.json": "e3c7a904047927ae37d666c9f26aef04d602111e293d4a0336ac92a7f1dfda91",
+    "SearchTrend/finance/venture_capital_96_12_4_10events.json": "67664ef2e12d8f7a2f1c4422a6943aa360384e2ecad1704e6b8ba0a08501e2e0",
+    "SearchTrend/pets/animal_migration_96_12_4_10events.json": "035621ce27a055bbe811b7e07e78792f1827184c907534fcbd65caab1e37a450",
+    "SearchTrend/pets/animal_rescue_96_12_4_10events.json": "6e1d3d10ddb0e28ac38f25538e2cd7499ea2993cb89a79b16c670ceef86abdf7",
+    "SearchTrend/pets/animal_welfare_96_12_4_10events.json": "16724b31291e5b8df071710b0faf77de3b5eed05ff23fc83e7598be4d4a60036",
+    "SearchTrend/pets/beekeeping_96_12_4_10events.json": "f30eb89a2ba300a89396c98bd93266f731af163f48aba13221782fe0cd5b1cd9",
+    "SearchTrend/pets/biodiversity_96_12_4_10events.json": "7d9f840451498b844b5050a9e75c8aae50633f0ec76f37a77ab0a839d5ddc04b",
+    "SearchTrend/pets/invasive_species_96_12_4_10events.json": "7ba572da2bfa8dc5bce0e1613bd8ed680c72c05ae18443c7c2da10855eb4a29d",
+    "SearchTrend/pets/marine_life_96_12_4_10events.json": "7c18ce77706c4941b2cf729880e2283727af4dbb12d88c1f7811ee37ecb7eb94",
+    "SearchTrend/pets/pest_control_96_12_4_10events.json": "0e554c76e8b804b3f7022f31f127bc5ce1d5cc5ab9f81938fee7457e0316881c",
+    "SearchTrend/pets/pet_adoption_96_12_4_10events.json": "db18392f1676334cf06af747adac937c6c4c9969a46baa104dc0ccf935754d51",
+    "SearchTrend/pets/pet_health_96_12_4_10events.json": "97d052cd853517334f8a868195d1086a93c0f5ba0c521769d37a165015d45def",
+    "SearchTrend/public_health/air_pollution_96_12_4_10events.json": "e37e4a3e497aed1f027b1102014d8474d58f73bbcd6859cb44a1531c9a9b6d40",
+    "SearchTrend/public_health/climate_change_96_12_4_10events.json": "1a156539a1f76e2427f92d066aedd7d031cc7862189bcacbacf8d5725391e31e",
+    "SearchTrend/public_health/diabetes_96_12_4_10events.json": "109988539acad1cd23c09fd9cb3ed958d6ec03d1206cb03a29f56d48a5710737",
+    "SearchTrend/public_health/drug_overdose_96_12_4_10events.json": "d409fe67bd5892c6204e72a8131e9dfdea2d5fdd0d6e4238d5ba55e486865bca",
+    "SearchTrend/public_health/food_safety_96_12_4_10events.json": "7795b7ae1b0e0a47de60665c0ce01edc1eca4146c28270deabf76af7613cc7e6",
+    "SearchTrend/public_health/hiv_aids_96_12_4_10events.json": "4554d227286f73222a5c61afffab0a3320b3e4d9df79b09d5bdb346ead9a5552",
+    "SearchTrend/public_health/infectious_disease_96_12_4_10events.json": "2e2f05580a4d2d40a0469b4874dfe75acb08518fd1bcba411e1581e7a68eee76",
+    "SearchTrend/public_health/mental_health_96_12_4_10events.json": "378174b75b5482840c9f087f2e8e55b463ef5032e327bf4e9d9d51b9cd2c64e0",
+    "SearchTrend/public_health/obesity_96_12_4_10events.json": "be1339e70d291caed1e195060a1b2dacc04c662032511874de68d02cf045d050",
+    "SearchTrend/public_health/opioid_crisis_96_12_4_10events.json": "d6e5d36bc2c38ff97abb8db09261e598850eb13ae93d288618c79e584c01a6eb",
+    "SearchTrend/public_policy/carbon_emissions_96_12_4_10events.json": "da1da8d114430c00cf079b1992f057efebdbcfb61fceaa0742c1e7af31f76f59",
+    "SearchTrend/public_policy/federal_reserve_96_12_4_10events.json": "ca26c7291bd8765a582837f148f20a7ced8434b24962865128b28f97f58e77f2",
+    "SearchTrend/public_policy/healthcare_policy_96_12_4_10events.json": "8de9d21cdb68dbd3401e8424427058cba453c2ae3913be8e08a3aafdee10f403",
+    "SearchTrend/public_policy/human_rights_96_12_4_10events.json": "0cfb960512a67f216471decc3200fe6b29490267209c0bb239fcca90d6286962",
+    "SearchTrend/public_policy/immigration_reform_96_12_4_10events.json": "c29d5e3b4dcdab986c0b22ad06893a1e1d17369942a83e611426c408132e2d85",
+    "SearchTrend/public_policy/national_debt_96_12_4_10events.json": "c53f48ff6414c6975790203d65f9f03f6e44e23b94ba270473c57d4fd6beabb6",
+    "SearchTrend/public_policy/presidential_election_96_12_4_10events.json": "e73867d4a26ce61d538203a2ee0db7186a5aea14e741c41ef06cc609789cbef9",
+    "SearchTrend/public_policy/refugee_support_96_12_4_10events.json": "81beaaf2dbc637ed5329dc8be08874861498818e8867b0da1889ded895ea3704",
+    "SearchTrend/public_policy/renewable_energy_96_12_4_10events.json": "c0f29635d7ccf0f3fdbc42b9ece22538f05ae920614f9bc8328b00a3b388be19",
+    "SearchTrend/public_policy/space_exploration_96_12_4_10events.json": "e74af5d694ad73cfe55bbace192d461362aa17cc8f883d1c33912210da5e8c60",
+    "SearchTrend/public_policy/wildlife_conservation_96_12_4_10events.json": "9269ce86d6a9c492138caf126b4fcfbe6d39e3a23e86b607ebe0932d6c7a10dc",
+    "SearchTrend/science/cancer_research_96_12_4_10events.json": "3df2bcc97d52a3b546faca0ac14e0a23dbe631317d58793fa355a52a6ffc7466",
+    "SearchTrend/science/data_breach_96_12_4_10events.json": "86945c98d663c580acfacfed399cf8abf31de8de6638476f5afe78d3d74bbe7c",
+    "SearchTrend/science/earthquake_96_12_4_10events.json": "830b8713c0cc5befdcd225a66b8802b7b6f885a6d77ee93e59f5eb5be85761be",
+    "SearchTrend/science/food_recall_96_12_4_10events.json": "056dc1cc0e96333b5beec537a025025d3bd489b7320d12851ff3f0b6ea5ad8ee",
+    "SearchTrend/science/gene_editing_96_12_4_10events.json": "416ed54a22b071040df106e4a0e262649c44ca5e125e71e086b4507cbbab7276",
+    "SearchTrend/science/meteor_shower_96_12_4_10events.json": "ad7d19ba4b226e3a6b53718dfe67cc8dcbff7dc093655f0650df56e7a1e86ee0",
+    "SearchTrend/science/nobel_prize_96_12_4_10events.json": "c4cc12916792b7552450deb5a891eda0979c8f05708c05dac2ab955533293523",
+    "SearchTrend/science/quantum_computing_96_12_4_10events.json": "cd16747f183ef497fab05d9b231b49042ae5ec33596f0f9ac8d7ad6343c84273",
+    "SearchTrend/science/vaccine_research_96_12_4_10events.json": "7076c39bfcb462f8dd17c2e01975b0a467e9f5d310a70f41ebb105a20fcae75f",
+    "SearchTrend/science/volcanic_eruption_96_12_4_10events.json": "d7bc067d63b94f989f731f02e9beae7d6bce985421de53ed3aeccd0dc8f89769",
+    "SearchTrend/shopping/air_conditioner_96_12_4_10events.json": "255b26c4929c4bf520d37ecdf9e069b7c83d166c0f57607d5af9290323fc527d",
+    "SearchTrend/shopping/back_to_school_96_12_4_10events.json": "aeea97dc1516ec5d7441efcca49d3677d2f1d06ef4401b9e346ced82f2c1f7cf",
+    "SearchTrend/shopping/black_friday_deals_96_12_4_10events.json": "dc04c4fd310bd9f90ecd825fb350f1f86f727840b75d532dddaa6ef331d78b48",
+    "SearchTrend/shopping/christmas_gifts_96_12_4_10events.json": "50e43f1bd4ec9ad303836fd3f5ce6572fde1c1c14ac7455f5254033e4f3127a0",
+    "SearchTrend/shopping/fashion_week_96_12_4_10events.json": "8fd2e86eafe040f20e0acf9d2e7b9b8c7225356aefdd8a3c48e52d97264373b1",
+    "SearchTrend/shopping/flu_shot_96_12_4_10events.json": "63ae9f948dd234ab4d4b1d0830357309ce6f5fc2e818166d4216e6abc5816ed9",
+    "SearchTrend/shopping/halloween_costumes_96_12_4_10events.json": "526c1956c11bcc75e9e4109e0d5c428445b37797bd0dc6f5cf3a30486d6f8544",
+    "SearchTrend/shopping/organic_food_96_12_4_10events.json": "fbbc22c604892ed35889d9c6605b4c7835e6e92f7c1e26bf3fc7c0e1599447b6",
+    "SearchTrend/shopping/ski_gear_96_12_4_10events.json": "9c5a959462ee6cb428538ed222e6dff8d9ee39bc59122eb8c6d87d1159a273a6",
+    "SearchTrend/shopping/tax_software_96_12_4_10events.json": "454f08b9705d580e14259473a9abe3090dd82cf75f1a66f87d3e002dd50c14fb",
+    "SearchTrend/society/affordable_housing_96_12_4_10events.json": "1b1fc835e9e14195fed0ab7b5e74c054a6fe4499f68a5c52e4c13b54b3282cd1",
+    "SearchTrend/society/cybersecurity_96_12_4_10events.json": "d02a761ae2de4e0b093451c18f8fdf0a564a5224ce9f0f193aa5ecdc4d6315d7",
+    "SearchTrend/society/data_privacy_96_12_4_10events.json": "c61824d60915a640a4e7e1e7803c1c6db358a7459ddcb35220d677241d0d7241",
+    "SearchTrend/society/domestic_violence_96_12_4_10events.json": "9ef827b32ab1feb93b37f1ebcc81f109b98bf31b638aa806f2ac034f206ae90f",
+    "SearchTrend/society/gender_equality_96_12_4_10events.json": "92eec165f409fe77c4ad694c4074cd4228542998c81b4b05318844edbf468ed0",
+    "SearchTrend/society/homelessness_96_12_4_10events.json": "b2af0f43ccc05c115b903431e96792ac3bbedc498d1fb58e4609f809423cccbb",
+    "SearchTrend/society/income_inequality_96_12_4_10events.json": "fdf8375ae852a4d75401dfdf1a4f64af748fd209c08d86a07a6907da69ceb6f6",
+    "SearchTrend/society/infrastructure_spending_96_12_4_10events.json": "548339485c428be8b2384d2d8f1eb1f314dcd516aed7a51bca796cef85d4fc22",
+    "SearchTrend/society/protest_96_12_4_10events.json": "c0417906912084209ad5bae5ebb93636dafbe8925ec634a64814a1316d8c2883",
+    "SearchTrend/society/wildfires_96_12_4_10events.json": "a41c612db052137eb2625c8ec54318d138c2fabfe13adb1d1e4989fc28fdf6b3",
+    "SearchTrend/traffic/air_travel_96_12_4_10events.json": "670535bac6c0f0f8d89f67f58f45f4817e7f7b1322d8355aa5b3abe4223eda1f",
+    "SearchTrend/traffic/autonomous_driving_96_12_4_10events.json": "01ed6dde95b735c9dd609b0955d86987d0366ffbcdf580ff49e531e157464620",
+    "SearchTrend/traffic/electric_vehicle_96_12_4_10events.json": "e693e3f9a70e4e1a32ea5ca567643bc6a043cbff9a7dcb73aef5fdc0fe2c43c2",
+    "SearchTrend/traffic/formula_1_96_12_4_10events.json": "09f16c4170af8864ed473884424c72e51fe879ab15887ec21334c8cf3baf08c4",
+    "SearchTrend/traffic/gas_prices_96_12_4_10events.json": "97d0c8576e0619d1daf0083261e69f41825a4ff1bb4df1cd483b67cc6791acef",
+    "SearchTrend/traffic/rocket_launch_96_12_4_10events.json": "4939904a3772170e3adc9ca56bd701df469fb61899412e6437274f71f2ec5b3c",
+    "SearchTrend/traffic/tesla_96_12_4_10events.json": "3f1547599687364736b63a55840c315c46d0276ba5b2c71b70a7b2bd68300987",
+    "SearchTrend/traffic/tour_de_france_96_12_4_10events.json": "a9de5cf3fca3edb1fdeb4db0713f9e73f065dea2c4b0ee02151d65b1824cd167",
+    "SearchTrend/traffic/traffic_insurance_96_12_4_10events.json": "dc4173f3f3287dacdbc1b925b6fedf13d9e8c6f764d53ee13dec3a1b90ff1b33",
+    "SearchTrend/traffic/used_car_96_12_4_10events.json": "206f0947a2e659c6d7ced175c6f8eb2e0d1249e3301f5e6e47235b145dba0b47"
+  }
+}

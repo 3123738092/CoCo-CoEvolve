@@ -1,0 +1,369 @@
+{
+  "train_inputs_sha256": "11b9ad0bc5344eba700c89d69e3598eba4efbc162737b2b8fefc4515c7ea0916",
+  "steps": {
+    "41": [
+      "CommodityPrice/StrategicAndHighValueMaterials/platinum_usd_t_oz_96_12_12_10events::28",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/indium_cny_kg_96_12_12_10events::41",
+      "CommodityPrice/CropsAndStaples/wheat_usd_bu_96_12_12_10events::43",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/indium_cny_kg_96_12_12_10events::53"
+    ],
+    "42": [
+      "SearchTrend/shopping/back_to_school_96_12_4_10events::1",
+      "CommodityPrice/EnergyAndFuels/coal_usd_t_96_12_12_10events::53",
+      "CommodityPrice/EnergyAndFuels/gasoline_usd_gal_96_12_12_10events::18",
+      "SearchTrend/pets/animal_migration_96_12_4_10events::7"
+    ],
+    "43": [
+      "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events::36",
+      "SearchTrend/public_policy/immigration_reform_96_12_4_10events::5",
+      "CommodityPrice/LivestockAndFoodProducts/butter_eur_t_96_12_12_10events::52",
+      "CommodityPrice/LivestockAndFoodProducts/cheese_usd_lbs_96_12_12_10events::35"
+    ],
+    "44": [
+      "SearchTrend/finance/hedge_funds_96_12_4_10events::15",
+      "SearchTrend/science/earthquake_96_12_4_10events::1",
+      "CommodityPrice/LivestockAndFoodProducts/soybeans_usd_bu_96_12_12_10events::39",
+      "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events::39"
+    ],
+    "45": [
+      "SearchTrend/public_policy/federal_reserve_96_12_4_10events::12",
+      "SearchTrend/traffic/autonomous_driving_96_12_4_10events::3",
+      "SearchTrend/climate/sustainable_fashion_96_12_4_10events::4",
+      "CommodityPrice/RawMaterialsAndConstruction/steel_cny_t_96_12_12_10events::23"
+    ],
+    "46": [
+      "SearchTrend/public_policy/refugee_support_96_12_4_10events::11",
+      "CommodityPrice/RawMaterialsAndConstruction/polypropylene_cny_t_96_12_12_10events::19",
+      "CommodityPrice/StrategicAndHighValueMaterials/rhodium_usd_t_oz_96_12_12_10events::14",
+      "SearchTrend/arts/food_wine_festivals_96_12_4_10events::14"
+    ],
+    "47": [
+      "Currency/usdtomxn_exchangerate_96_12_12_10events::4",
+      "SearchTrend/economy/international_trade_96_12_4_10events::14",
+      "SearchTrend/public_health/infectious_disease_96_12_4_10events::9",
+      "SearchTrend/electronic_technology/apple_inc_96_12_4_10events::12"
+    ],
+    "48": [
+      "CommodityPrice/LivestockAndFoodProducts/beef_brl_kg_96_12_12_10events::52",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/molybdenum_cny_kg_96_12_12_10events::10",
+      "CommodityPrice/RawMaterialsAndConstruction/zinc_usd_t_96_12_12_10events::46",
+      "CommodityPrice/EnergyAndFuels/bitumen_cny_t_96_12_12_10events::32"
+    ],
+    "49": [
+      "Currency/usdtocad_exchangerate_96_12_12_10events::48",
+      "CommodityPrice/CropsAndStaples/diammonium_usd_t_96_12_12_10events::26",
+      "SearchTrend/society/cybersecurity_96_12_4_10events::13",
+      "SearchTrend/science/gene_editing_96_12_4_10events::3"
+    ],
+    "50": [
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/gallium_cny_kg_96_12_12_10events::57",
+      "SearchTrend/society/cybersecurity_96_12_4_10events::14",
+      "CommodityPrice/RawMaterialsAndConstruction/tin_usd_t_96_12_12_10events::50",
+      "CommodityPrice/CropsAndStaples/canola_cad_t_96_12_12_10events::50"
+    ],
+    "51": [
+      "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events::51",
+      "CommodityPrice/CropsAndStaples/wheat_usd_bu_96_12_12_10events::51",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/gallium_cny_kg_96_12_12_10events::47",
+      "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events::22"
+    ],
+    "52": [
+      "CommodityPrice/CropsAndStaples/potatoes_eur_100kg_96_12_12_10events::21",
+      "Currency/usdtobrl_exchangerate_96_12_12_10events::30",
+      "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events::50",
+      "SearchTrend/public_health/food_safety_96_12_4_10events::13"
+    ],
+    "53": [
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/indium_cny_kg_96_12_12_10events::29",
+      "CommodityPrice/StrategicAndHighValueMaterials/lithium_cny_t_96_12_12_10events::43",
+      "SearchTrend/pets/animal_migration_96_12_4_10events::2",
+      "CommodityPrice/RawMaterialsAndConstruction/steel_cny_t_96_12_12_10events::43"
+    ],
+    "54": [
+      "SearchTrend/public_policy/refugee_support_96_12_4_10events::11",
+      "CommodityPrice/LivestockAndFoodProducts/coffee_usd_lbs_96_12_12_10events::23",
+      "SearchTrend/shopping/black_friday_deals_96_12_4_10events::15",
+      "SearchTrend/shopping/flu_shot_96_12_4_10events::10"
+    ],
+    "55": [
+      "SearchTrend/finance/goldman_sachs_96_12_4_10events::10",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/magnesium_cny_t_96_12_12_10events::31",
+      "SearchTrend/finance/goldman_sachs_96_12_4_10events::12",
+      "SearchTrend/climate/deforestation_96_12_4_10events::0"
+    ],
+    "56": [
+      "CommodityPrice/RawMaterialsAndConstruction/lead_usd_t_96_12_12_10events::60",
+      "CommodityPrice/EnergyAndFuels/methanol_cny_t_96_12_12_10events::42",
+      "CommodityPrice/EnergyAndFuels/naphtha_usd_t_96_12_12_10events::25",
+      "SearchTrend/economy/government_spending_96_12_4_10events::5"
+    ],
+    "57": [
+      "Currency/usdtohkd_exchangerate_96_12_12_10events::14",
+      "SearchTrend/climate/sustainable_fashion_96_12_4_10events::7",
+      "SearchTrend/climate/endangered_species_96_12_4_10events::1",
+      "SearchTrend/finance/asset_management_96_12_4_10events::11"
+    ],
+    "58": [
+      "CommodityPrice/CropsAndStaples/urea_usd_t_96_12_12_10events::55",
+      "CommodityPrice/EnergyAndFuels/naphtha_usd_t_96_12_12_10events::37",
+      "CommodityPrice/EnergyAndFuels/bitumen_cny_t_96_12_12_10events::4",
+      "SearchTrend/arts/music_festivals_96_12_4_10events::12"
+    ],
+    "59": [
+      "Currency/usdtocad_exchangerate_96_12_12_10events::58",
+      "CommodityPrice/EnergyAndFuels/rapeseed_eur_t_96_12_12_10events::34",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/molybdenum_cny_kg_96_12_12_10events::16",
+      "CommodityPrice/RawMaterialsAndConstruction/lumber_usd_1000_board_feet_96_12_12_10events::21"
+    ],
+    "60": [
+      "CommodityPrice/RawMaterialsAndConstruction/lead_usd_t_96_12_12_10events::59",
+      "SearchTrend/public_policy/presidential_election_96_12_4_10events::3",
+      "SearchTrend/electronic_technology/amazon_96_12_4_10events::5",
+      "CommodityPrice/LivestockAndFoodProducts/corn_usd_bu_96_12_12_10events::26"
+    ],
+    "61": [
+      "SearchTrend/climate/marine_pollution_96_12_4_10events::10",
+      "CommodityPrice/RawMaterialsAndConstruction/lead_usd_t_96_12_12_10events::4",
+      "CommodityPrice/StrategicAndHighValueMaterials/lithium_cny_t_96_12_12_10events::43",
+      "SearchTrend/electronic_technology/nvidia_96_12_4_10events::7"
+    ],
+    "62": [
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/polyvinyl_cny_t_96_12_12_10events::22",
+      "CommodityPrice/EnergyAndFuels/coal_usd_t_96_12_12_10events::25",
+      "SearchTrend/economy/taxes_96_12_4_10events::8",
+      "SearchTrend/science/earthquake_96_12_4_10events::6"
+    ],
+    "63": [
+      "CommodityPrice/EnergyAndFuels/naphtha_usd_t_96_12_12_10events::33",
+      "CommodityPrice/CropsAndStaples/urea_usd_t_96_12_12_10events::26",
+      "SearchTrend/public_policy/renewable_energy_96_12_4_10events::6",
+      "CommodityPrice/CropsAndStaples/cotton_usd_lbs_96_12_12_10events::22"
+    ],
+    "64": [
+      "CommodityPrice/EnergyAndFuels/methanol_cny_t_96_12_12_10events::34",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/indium_cny_kg_96_12_12_10events::16",
+      "CommodityPrice/LivestockAndFoodProducts/soybeans_usd_bu_96_12_12_10events::49",
+      "SearchTrend/arts/national_football_league_96_12_4_10events::11"
+    ],
+    "65": [
+      "SearchTrend/pets/animal_migration_96_12_4_10events::4",
+      "SearchTrend/finance/stock_market_96_12_4_10events::1",
+      "CommodityPrice/RawMaterialsAndConstruction/steel_cny_t_96_12_12_10events::39",
+      "SearchTrend/arts/major_league_baseball_96_12_4_10events::15"
+    ],
+    "66": [
+      "CommodityPrice/CropsAndStaples/wheat_usd_bu_96_12_12_10events::49",
+      "CommodityPrice/LivestockAndFoodProducts/soybeans_usd_bu_96_12_12_10events::35",
+      "Currency/usdtomxn_exchangerate_96_12_12_10events::49",
+      "CommodityPrice/CropsAndStaples/barley_inr_t_96_12_12_10events::45"
+    ],
+    "67": [
+      "SearchTrend/arts/broadway_shows_96_12_4_10events::8",
+      "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events::40",
+      "SearchTrend/electronic_technology/consumer_electronics_96_12_4_10events::9",
+      "CommodityPrice/StrategicAndHighValueMaterials/neodymium_cny_t_96_12_12_10events::1"
+    ],
+    "68": [
+      "SearchTrend/climate/sustainable_fashion_96_12_4_10events::3",
+      "SearchTrend/science/meteor_shower_96_12_4_10events::2",
+      "SearchTrend/pets/animal_migration_96_12_4_10events::12",
+      "CommodityPrice/LivestockAndFoodProducts/poultry_brl_kgs_96_12_12_10events::55"
+    ],
+    "69": [
+      "CommodityPrice/RawMaterialsAndConstruction/lead_usd_t_96_12_12_10events::56",
+      "CommodityPrice/StrategicAndHighValueMaterials/nickel_usd_t_96_12_12_10events::49",
+      "CommodityPrice/RawMaterialsAndConstruction/tin_usd_t_96_12_12_10events::29",
+      "CommodityPrice/CropsAndStaples/wheat_usd_bu_96_12_12_10events::48"
+    ],
+    "70": [
+      "SearchTrend/shopping/organic_food_96_12_4_10events::2",
+      "SearchTrend/public_policy/space_exploration_96_12_4_10events::3",
+      "CommodityPrice/EnergyAndFuels/bitumen_cny_t_96_12_12_10events::7",
+      "CommodityPrice/StrategicAndHighValueMaterials/rhodium_usd_t_oz_96_12_12_10events::30"
+    ],
+    "71": [
+      "CommodityPrice/CropsAndStaples/wheat_usd_bu_96_12_12_10events::37",
+      "CommodityPrice/CropsAndStaples/urea_usd_t_96_12_12_10events::22",
+      "SearchTrend/shopping/tax_software_96_12_4_10events::11",
+      "SearchTrend/finance/investment_banking_96_12_4_10events::11"
+    ],
+    "72": [
+      "SearchTrend/pets/pet_health_96_12_4_10events::1",
+      "SearchTrend/public_policy/human_rights_96_12_4_10events::8",
+      "CommodityPrice/LivestockAndFoodProducts/salmon_nok_kg_96_12_12_10events::30",
+      "CommodityPrice/CropsAndStaples/wheat_usd_bu_96_12_12_10events::34"
+    ],
+    "73": [
+      "SearchTrend/public_health/climate_change_96_12_4_10events::10",
+      "CommodityPrice/EnergyAndFuels/ethanol_usd_gal_96_12_12_10events::17",
+      "CommodityPrice/RawMaterialsAndConstruction/lead_usd_t_96_12_12_10events::23",
+      "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events::31"
+    ],
+    "74": [
+      "SearchTrend/society/homelessness_96_12_4_10events::4",
+      "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events::26",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/germanium_cny_kg_96_12_12_10events::53",
+      "SearchTrend/arts/national_basketball_association_96_12_4_10events::5"
+    ],
+    "75": [
+      "CommodityPrice/LivestockAndFoodProducts/beef_brl_kg_96_12_12_10events::43",
+      "SearchTrend/shopping/black_friday_deals_96_12_4_10events::4",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/magnesium_cny_t_96_12_12_10events::57",
+      "SearchTrend/shopping/organic_food_96_12_4_10events::0"
+    ],
+    "76": [
+      "SearchTrend/society/homelessness_96_12_4_10events::0",
+      "CommodityPrice/CropsAndStaples/rice_usd_cwt_96_12_12_10events::29",
+      "SearchTrend/traffic/tour_de_france_96_12_4_10events::11",
+      "CommodityPrice/EnergyAndFuels/ethanol_usd_gal_96_12_12_10events::32"
+    ],
+    "77": [
+      "SearchTrend/climate/heavy_rainfall_96_12_4_10events::4",
+      "SearchTrend/shopping/tax_software_96_12_4_10events::7",
+      "SearchTrend/shopping/air_conditioner_96_12_4_10events::0",
+      "SearchTrend/public_health/opioid_crisis_96_12_4_10events::4"
+    ],
+    "78": [
+      "CommodityPrice/StrategicAndHighValueMaterials/rhodium_usd_t_oz_96_12_12_10events::52",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/titanium_cny_kg_96_12_12_10events::11",
+      "CommodityPrice/RawMaterialsAndConstruction/polypropylene_cny_t_96_12_12_10events::45",
+      "CommodityPrice/StrategicAndHighValueMaterials/rhodium_usd_t_oz_96_12_12_10events::34"
+    ],
+    "79": [
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/indium_cny_kg_96_12_12_10events::35",
+      "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events::43",
+      "SearchTrend/arts/film_festivals_96_12_4_10events::4",
+      "CommodityPrice/LivestockAndFoodProducts/cheese_usd_lbs_96_12_12_10events::56"
+    ],
+    "80": [
+      "CommodityPrice/StrategicAndHighValueMaterials/palladium_usd_t_oz_96_12_12_10events::28",
+      "SearchTrend/electronic_technology/drones_96_12_4_10events::11",
+      "CommodityPrice/StrategicAndHighValueMaterials/rhodium_usd_t_oz_96_12_12_10events::51",
+      "CommodityPrice/EnergyAndFuels/coal_usd_t_96_12_12_10events::2"
+    ],
+    "81": [
+      "CommodityPrice/CropsAndStaples/cocoa_usd_t_96_12_12_10events::22",
+      "SearchTrend/electronic_technology/meta_platforms_96_12_4_10events::4",
+      "SearchTrend/traffic/traffic_insurance_96_12_4_10events::10",
+      "SearchTrend/science/vaccine_research_96_12_4_10events::14"
+    ],
+    "82": [
+      "CommodityPrice/EnergyAndFuels/naphtha_usd_t_96_12_12_10events::50",
+      "CommodityPrice/EnergyAndFuels/coal_usd_t_96_12_12_10events::8",
+      "SearchTrend/public_policy/presidential_election_96_12_4_10events::14",
+      "CommodityPrice/RawMaterialsAndConstruction/steel_cny_t_96_12_12_10events::34"
+    ],
+    "83": [
+      "SearchTrend/public_health/air_pollution_96_12_4_10events::10",
+      "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events::40",
+      "CommodityPrice/LivestockAndFoodProducts/coffee_usd_lbs_96_12_12_10events::25",
+      "Currency/usdtogbp_exchangerate_96_12_12_10events::32"
+    ],
+    "84": [
+      "CommodityPrice/EnergyAndFuels/brent_usd_bbl_96_12_12_10events::33",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/magnesium_cny_t_96_12_12_10events::42",
+      "Currency/usdtokrw_exchangerate_96_12_12_10events::33",
+      "CommodityPrice/StrategicAndHighValueMaterials/manganese_cny_mtu_96_12_12_10events::38"
+    ],
+    "85": [
+      "CommodityPrice/LivestockAndFoodProducts/salmon_nok_kg_96_12_12_10events::33",
+      "SearchTrend/economy/international_trade_96_12_4_10events::15",
+      "SearchTrend/public_policy/space_exploration_96_12_4_10events::12",
+      "CommodityPrice/StrategicAndHighValueMaterials/palladium_usd_t_oz_96_12_12_10events::49"
+    ],
+    "86": [
+      "SearchTrend/traffic/formula_1_96_12_4_10events::12",
+      "SearchTrend/public_policy/healthcare_policy_96_12_4_10events::7",
+      "CommodityPrice/CropsAndStaples/canola_cad_t_96_12_12_10events::56",
+      "SearchTrend/science/gene_editing_96_12_4_10events::9"
+    ],
+    "87": [
+      "CommodityPrice/StrategicAndHighValueMaterials/palladium_usd_t_oz_96_12_12_10events::23",
+      "CommodityPrice/EnergyAndFuels/propane_usd_gal_96_12_12_10events::34",
+      "CommodityPrice/LivestockAndFoodProducts/coffee_usd_lbs_96_12_12_10events::40",
+      "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events::34"
+    ],
+    "88": [
+      "CommodityPrice/EnergyAndFuels/uranium_usd_lbs_96_12_12_10events::36",
+      "CommodityPrice/EnergyAndFuels/rapeseed_eur_t_96_12_12_10events::15",
+      "SearchTrend/science/food_recall_96_12_4_10events::14",
+      "CommodityPrice/LivestockAndFoodProducts/poultry_brl_kgs_96_12_12_10events::60"
+    ],
+    "89": [
+      "CommodityPrice/StrategicAndHighValueMaterials/gold_usd_t_oz_96_12_12_10events::54",
+      "CommodityPrice/StrategicAndHighValueMaterials/manganese_cny_mtu_96_12_12_10events::12",
+      "SearchTrend/traffic/air_travel_96_12_4_10events::4",
+      "CommodityPrice/RawMaterialsAndConstruction/rubber_usd_cents_kg_96_12_12_10events::60"
+    ],
+    "90": [
+      "Currency/usdtochf_exchangerate_96_12_12_10events::42",
+      "CommodityPrice/RawMaterialsAndConstruction/polypropylene_cny_t_96_12_12_10events::39",
+      "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events::30",
+      "SearchTrend/public_health/air_pollution_96_12_4_10events::6"
+    ],
+    "91": [
+      "SearchTrend/pets/animal_rescue_96_12_4_10events::12",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/polyvinyl_cny_t_96_12_12_10events::33",
+      "CommodityPrice/CropsAndStaples/urea_usd_t_96_12_12_10events::28",
+      "CommodityPrice/EnergyAndFuels/methanol_cny_t_96_12_12_10events::26"
+    ],
+    "92": [
+      "SearchTrend/climate/sustainable_fashion_96_12_4_10events::7",
+      "CommodityPrice/StrategicAndHighValueMaterials/lithium_cny_t_96_12_12_10events::28",
+      "CommodityPrice/CropsAndStaples/sugar_usd_lbs_96_12_12_10events::19",
+      "CommodityPrice/CropsAndStaples/barley_inr_t_96_12_12_10events::57"
+    ],
+    "93": [
+      "Currency/usdtobrl_exchangerate_96_12_12_10events::56",
+      "CommodityPrice/LivestockAndFoodProducts/cheese_usd_lbs_96_12_12_10events::55",
+      "CommodityPrice/StrategicAndHighValueMaterials/cobalt_usd_t_96_12_12_10events::13",
+      "CommodityPrice/LivestockAndFoodProducts/soybeans_usd_bu_96_12_12_10events::10"
+    ],
+    "94": [
+      "SearchTrend/economy/student_loans_96_12_4_10events::13",
+      "SearchTrend/science/food_recall_96_12_4_10events::1",
+      "SearchTrend/economy/cost_of_living_96_12_4_10events::9",
+      "SearchTrend/science/quantum_computing_96_12_4_10events::12"
+    ],
+    "95": [
+      "CommodityPrice/CropsAndStaples/cocoa_usd_t_96_12_12_10events::25",
+      "CommodityPrice/EnergyAndFuels/rapeseed_eur_t_96_12_12_10events::55",
+      "CommodityPrice/EnergyAndFuels/coal_usd_t_96_12_12_10events::24",
+      "CommodityPrice/LivestockAndFoodProducts/milk_usd_cwt_96_12_12_10events::54"
+    ],
+    "96": [
+      "SearchTrend/public_policy/wildlife_conservation_96_12_4_10events::15",
+      "CommodityPrice/CropsAndStaples/potatoes_eur_100kg_96_12_12_10events::59",
+      "Currency/usdtokrw_exchangerate_96_12_12_10events::30",
+      "SearchTrend/shopping/ski_gear_96_12_4_10events::13"
+    ],
+    "97": [
+      "SearchTrend/science/food_recall_96_12_4_10events::8",
+      "CommodityPrice/LivestockAndFoodProducts/milk_usd_cwt_96_12_12_10events::46",
+      "SearchTrend/economy/federal_budget_deficit_96_12_4_10events::10",
+      "CommodityPrice/LivestockAndFoodProducts/cheese_usd_lbs_96_12_12_10events::28"
+    ],
+    "98": [
+      "CommodityPrice/CropsAndStaples/rice_usd_cwt_96_12_12_10events::46",
+      "CommodityPrice/StrategicAndHighValueMaterials/platinum_usd_t_oz_96_12_12_10events::34",
+      "Currency/usdtoinr_exchangerate_96_12_12_10events::38",
+      "CommodityPrice/CropsAndStaples/rice_usd_cwt_96_12_12_10events::30"
+    ],
+    "99": [
+      "Currency/usdtohkd_exchangerate_96_12_12_10events::43",
+      "CommodityPrice/RawMaterialsAndConstruction/rubber_usd_cents_kg_96_12_12_10events::55",
+      "CommodityPrice/SpecialtyAndAdvancedMaterials/polyvinyl_cny_t_96_12_12_10events::20",
+      "CommodityPrice/EnergyAndFuels/propane_usd_gal_96_12_12_10events::28"
+    ],
+    "100": [
+      "Currency/usdtohkd_exchangerate_96_12_12_10events::9",
+      "SearchTrend/science/quantum_computing_96_12_4_10events::4",
+      "SearchTrend/arts/national_football_league_96_12_4_10events::11",
+      "SearchTrend/traffic/traffic_insurance_96_12_4_10events::6"
+    ]
+  },
+  "pool": 5110,
+  "parallel_matched_steps": 40,
+  "rollouts_per_window": 8,
+  "train_targets_loaded": 0
+}

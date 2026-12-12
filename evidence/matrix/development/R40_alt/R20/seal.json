@@ -1,0 +1,28 @@
+{
+  "cohort_sha256": "357b69a6a30ab150e3bd0a7cc423e4e335b6595011e43e8591ab1643c4424ce5",
+  "input_sha256": "04ac66c3f2f350de2d4dc3e74fd5f80b64d22ca0e2e9ec728ff465c082fd5299",
+  "split": "validation",
+  "masks": [
+    "both"
+  ],
+  "windows": 418,
+  "forecaster": "e6a451557380a03023322c682c7fd242a52cbc4b37ccfabf9e01f32110f80e7b",
+  "sources": {
+    "native": {
+      "content_sha256": "a7f97ce1a6a2cba9f69c738f269839a0a7b8b642624bcc57899bafc140d21abc",
+      "config_sha256": "6edb1bf1cd5ed2eccaa7925adfcb4fb89374dbc03c83c89fd29e2b399f8822a3",
+      "sampling": {
+        "engine": "vllm",
+        "input_sha256": "150a6603101cd397b4c77ffe5f4559c92ceda69138d349ed8a50dce22e966108",
+        "base_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+        "adapter_revision": "adapter",
+        "max_model_len": 16384,
+        "max_tokens": 256,
+        "n": 5,
+        "dtype": "bfloat16",
+        "temperature": 1.0
+      }
+    }
+  },
+  "predictions_sha256": "7b2e275ac93c0d0435bf2822fd007572e55bd954ea265f3a714f3a0901404141"
+}
