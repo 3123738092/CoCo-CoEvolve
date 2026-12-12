@@ -1,0 +1,38 @@
+Verified 235 archived files against the manifest.
+Recomputed 134 score means from aligned window errors.
+Table 1                    H       T-       T+       N-       N+
+TimesX   short       0.8928   0.9208   0.9228   0.9266   0.8944
+TimesX   long        0.9084   0.9064   0.9068   0.9074   0.8919
+CiK      short       0.3095   0.3054   0.3082   0.3050   0.3017
+CiK      long        0.3107   0.3019   0.3057   0.3056   0.3024
+Table 2     X, X+M, X+M+future C, X+M+full C
+            0.935045 0.901543 0.906118 0.918377
+Separate 640-step history fit 0.900199
+Section 5.1.3 raw 0.652425 no_events 0.663961 wrong_events 0.670271 empty 0.662232
+  no_events minus raw, 95% CI [-0.007334, +0.030935]
+  wrong_events minus raw, 95% CI [-0.002350, +0.040483]
+Figure 1 and Table 3     Alt/native    Alt/empty    Sequential/native
+R0   F0 (   0 steps)     0.967051     0.967829
+R20  F0 (   0 steps)     0.964395     0.964583
+R20  F1 ( 320 steps)     0.961146     0.965662
+R40  F1 ( 320 steps)     0.960502     0.965831            0.960540
+R40  F2 ( 640 steps)     0.918377     0.924256            0.916758
+R60  F2 ( 640 steps)     0.918419     0.926323            0.919395
+R60  F3 ( 960 steps)     0.893510     0.901148            0.895548
+R80  F3 ( 960 steps)     0.894069     0.900212            0.897267
+R80  F4 (1280 steps)     0.884277     0.889842            0.887621
+R100 F4 (1280 steps)     0.882933     0.889881            0.889150
+R100 F5 (1600 steps)     0.879848     0.886952            0.886273
+Table 4 development              R20    R40(F0)    R40(F1)
+  R20                         0.657089   0.656675   0.656548
+  R40_seq                     0.658477   0.658020   0.657840
+  R40_alt                     0.658635   0.658231   0.658037
+Table 4 historical              R20    R40(F0)    R40(F1)
+  R20                         0.917744   0.919741   0.917360
+  R40_seq                     0.918774   0.920752   0.918346
+  R40_alt                     0.918787   0.920838   0.918377
+Post-report evidence           dev       historical
+  history                    0.640391       0.875607
+  fixed                      0.647874       0.882594
+  switch                     0.649747       0.883318
+PASS    All archived-data checks completed.
